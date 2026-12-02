@@ -60,6 +60,7 @@
 
 | 项目 Project | 简介 About | ⭐ | 技术 Stack |
 | :--- | :--- | :---: | :--- |
+| [Project.Projects](https://github.com/PlutoKeating/Project.Projects) | 跟着项目走的 AGENTS.md 规范：一句「接入规范」让 coding agent 按你的工程习惯干活，目录布局也有标准 · [源码](https://github.com/PlutoKeating/Project.Projects)<br>A portable AGENTS.md constitution that travels with each repository | <!-- stars:PlutoKeating/Project.Projects -->⭐ **0**<!-- /stars --> | Markdown |
 | [Quetzal](https://quetzal.plutokeating.beer) | 让 AI agent 住进旧手机：自主作息、感知身体，记忆通过 Git 跨设备延续 · [源码](https://github.com/PlutoKeating/Project.Quetzal)<br>An embodied AI agent runtime with a body clock and Git-synced memory across devices | <!-- stars:PlutoKeating/Project.Quetzal -->⭐ **3**<!-- /stars --> | TypeScript / Dart |
 | [dsh-lark-bot](https://dsh-lark-bot.plutokeating.beer) | 把 DeepSeek Harness 接入飞书：扫码绑定、流式卡片与并行任务 · [源码](https://github.com/PlutoKeating/dsh-lark-bot)<br>Use a coding agent directly from Feishu/Lark | <!-- stars:PlutoKeating/dsh-lark-bot -->⭐ **45**<!-- /stars --> | TypeScript |
 | [Milano Library](https://github.com/PlutoKeating/Project.MilanoLibrary) | 无数据库的视频资料库与重组编译器 · [源码](https://github.com/PlutoKeating/Project.MilanoLibrary)<br>Database-less video vault and recomposition compiler | <!-- stars:PlutoKeating/Project.MilanoLibrary -->⭐ **2**<!-- /stars --> | Python |
