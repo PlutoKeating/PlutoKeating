@@ -27,6 +27,7 @@
 在 **Deployments** 中确认生产部署为 **Success**，并打开分配的 `<项目名>.pages.dev`。检查首页、项目搜索、头像、贡献墙和下面几个静态资源：
 
 - `/style.css`
+- `/morning.html`（亮色主页，页脚可返回暗色 `/`）
 - `/app.js`
 - `/optics.js`
 - `/fonts/sora-latin-500-normal.woff2`
