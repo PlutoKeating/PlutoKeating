@@ -1,0 +1,10 @@
+{
+  "name": "1987 色样页",
+  "colors": ["#62BD38", "#F5BD19", "#FF8728", "#F43846", "#BC36AB", "#008FF0"],
+  "shadow": "0 1px 0 rgba(53, 32, 48, 0.22)",
+  "reason": "1987 年海报左上并列展示标准色和三色印刷示例；两栏都让绿、黄、橙、红、紫、蓝六道平涂色带直接相接。PlutoKeating 沿用这个次序，把黄调成金黄以区别暖白底，第四带用亮红，底带用偏青的亮蓝。字形不描边，底部只留 1px 硬投影。六个 HEX 是本次屏幕提案，未采用网上重建色值；实物翻拍不能证明 1977 年的精确色值。",
+  "sources": [
+    "https://arun.is/blog/apple-guidelines/",
+    "https://arun.is/_astro/full.DGNUiJe9.jpg"
+  ]
+}

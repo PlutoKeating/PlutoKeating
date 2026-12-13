@@ -1,0 +1,481 @@
+- generic [active] [ref=f12e1]:
+  - link "跳转到内容" [ref=f12e2] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f12e3]:
+    - banner [ref=f12e4]:
+      - generic [ref=f12e5]:
+        - link "PlutoKeating 首页" [ref=f12e6] [cursor=pointer]:
+          - /url: "#top"
+          - generic [ref=f12e7]: PlutoKeating
+        - navigation "主导航" [ref=f12e8]:
+          - link "项目目录" [ref=f12e9] [cursor=pointer]:
+            - /url: "#projects"
+          - link "代码轨迹" [ref=f12e10] [cursor=pointer]:
+            - /url: "#activity"
+          - link "联系我" [ref=f12e11] [cursor=pointer]:
+            - /url: "#contact"
+          - link "GitHub" [ref=f12e12] [cursor=pointer]:
+            - /url: https://github.com/PlutoKeating
+    - main [ref=f12e13]:
+      - region "Hello, world. I'm PlutoKeating." [ref=f12e14]:
+        - generic [ref=f12e15]:
+          - heading "Hello, world. I'm PlutoKeating." [level=1] [ref=f12e16]: Hello, world.I'm PlutoKeating.
+          - paragraph [ref=f12e17]: 在代码、硬件与 AI 的交界处持续探索。构建有用的东西，也享受拆解问题的过程。
+          - generic [ref=f12e18]:
+            - generic [ref=f12e19]:
+              - link "即刻体验作品" [ref=f12e20] [cursor=pointer]:
+                - /url: "#experience"
+              - link "浏览全部项目" [ref=f12e21] [cursor=pointer]:
+                - /url: "#projects"
+            - paragraph [ref=f12e25]:
+              - code [ref=f12e26]: Shell
+              - generic [aria-hidden] [ref=f12e27]: ·
+              - code [ref=f12e28]: Python
+              - generic [aria-hidden] [ref=f12e29]: ·
+              - code [ref=f12e30]: TypeScript
+              - generic [aria-hidden] [ref=f12e31]: ·
+              - code [ref=f12e32]: C
+          - generic [ref=f12e35]:
+            - generic [ref=f12e36]:
+              - paragraph [ref=f12e37]:
+                - generic [aria-hidden] [ref=f12e38]: ">"
+                - generic [ref=f12e39]: That is to make positive impacts on the world :)
+              - generic [ref=f12e40]:
+                - generic [ref=f12e41]:
+                  - generic [ref=f12e42]: "24"
+                  - paragraph [ref=f12e44]: 件作品，持续探索中
+                - generic [ref=f12e45]:
+                  - generic [ref=f12e46]: "6"
+                  - paragraph [ref=f12e48]: 个方向
+                - generic [ref=f12e49]:
+                  - generic [ref=f12e50]: "3"
+                  - paragraph [ref=f12e52]: 个领域：代码、硬件、AI
+              - list [ref=f12e53]:
+                - listitem [ref=f12e54]:
+                  - generic [ref=f12e56]: 可以直接打开体验的产品
+                - listitem [ref=f12e57]:
+                  - generic [ref=f12e59]: 效率工具、学习资源与硬件实践
+                - listitem [ref=f12e60]:
+                  - generic [ref=f12e62]: 持续构建中
+            - figure "PlutoKeating 代码 · 硬件 · AI" [ref=f12e63]:
+              - generic [ref=f12e64]:
+                - generic [ref=f12e66]: PlutoKeating
+                - generic [ref=f12e67]: 代码 · 硬件 · AI
+              - img "PlutoKeating 的个人头像：阳光下投射在地面的身影" [ref=f12e68]
+      - region "项目档案24" [ref=f12e69]:
+        - generic [ref=f12e70]:
+          - generic [ref=f12e71]:
+            - heading "项目档案24" [level=2] [ref=f12e72]
+            - paragraph [ref=f12e73]: 从可体验产品，到效率工具、学习资源、硬件实践与共创项目。
+          - generic [ref=f12e74]:
+            - navigation "项目分类" [ref=f12e75]:
+              - link "即刻体验" [ref=f12e76] [cursor=pointer]:
+                - /url: "#experience"
+              - link "效率和工具" [ref=f12e77] [cursor=pointer]:
+                - /url: "#tools"
+              - link "学习类" [ref=f12e78] [cursor=pointer]:
+                - /url: "#learning"
+              - link "技术开源" [ref=f12e79] [cursor=pointer]:
+                - /url: "#hardware"
+              - link "嵌入式开发" [ref=f12e80] [cursor=pointer]:
+                - /url: "#embedded"
+              - link "共创项目" [ref=f12e81] [cursor=pointer]:
+                - /url: "#contributions"
+            - generic [ref=f12e82]:
+              - generic [ref=f12e83]:
+                - generic [ref=f12e87]: 搜索项目
+                - searchbox "搜索项目" [ref=f12e88]
+              - status [ref=f12e89]: 24 个项目
+          - generic [ref=f12e90]:
+            - region "即刻体验 6" [ref=f12e91]:
+              - generic [ref=f12e92]:
+                - heading "即刻体验 6" [level=3] [ref=f12e93]:
+                  - text: 即刻体验
+                  - generic [ref=f12e95]: "6"
+                - paragraph [ref=f12e96]: 打开产品，直接体验
+              - generic [ref=f12e97]:
+                - article [ref=f12e98]:
+                  - generic [ref=f12e99]:
+                    - generic [ref=f12e100]: Goal Engineering · OpenCode V2 · TUI/Desktop/Mobile
+                    - generic [ref=f12e101]: 0 stars
+                  - heading [level=4] [ref=f12e102]:
+                    - link "UltraCode" [ref=f12e103] [cursor=pointer]:
+                      - /url: https://ultracode.plutokeating.beer/
+                  - paragraph [ref=f12e107]: "基于官方 OpenCode V2 的目标工程层：用一句话说清目标，UltraBuild / UltraPlan 双角色自动澄清、实现、开真实浏览器验收；终端、桌面、网页、手机共享同一进度A goal-engineering layer on official OpenCode V2: state the goal once, and UltraBuild / UltraPlan clarify, implement and verify in a real browser"
+                  - generic [ref=f12e108]:
+                    - link "查看 UltraCode 的源码" [ref=f12e109] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.UltraCode
+                      - generic [ref=f12e110]: 查看源码
+                    - generic [aria-hidden] [ref=f12e113]: 打开作品
+                - article [ref=f12e114]:
+                  - generic [ref=f12e115]:
+                    - generic [ref=f12e116]: Dart · Flutter · TypeScript
+                    - generic [ref=f12e117]: 源码未公开
+                  - heading [level=4] [ref=f12e118]:
+                    - link "你讲 · SayIt" [ref=f12e119] [cursor=pointer]:
+                      - /url: https://sayit.plutokeating.beer/
+                  - paragraph [ref=f12e123]: "闭眼即说、绝不丢话的口袋记录簿：想法冒出的那一秒讲出来，先接住原始音频，再整理成忠实可读的文字；支持 Android / Windows / Linux / 网页，源码暂未公开A pocket notebook for speaking without looking: capture the raw audio first, then turn rambling speech into faithful, readable text"
+                  - generic [ref=f12e124]:
+                    - generic [ref=f12e125]: 源码未公开
+                    - generic [aria-hidden] [ref=f12e126]: 打开作品
+                - article [ref=f12e127]:
+                  - generic [ref=f12e128]:
+                    - generic [ref=f12e129]: TypeScript · Vue
+                    - generic [ref=f12e130]: 源码未公开
+                  - heading [level=4] [ref=f12e131]:
+                    - link "GoGoGo · 走不走" [ref=f12e132] [cursor=pointer]:
+                      - /url: https://gogogo.plutokeating.beer/
+                  - paragraph [ref=f12e136]: 根据位置、场景与偏好生成可执行的出行计划；源码暂未公开An AI outing planner with a public Web experience
+                  - generic [ref=f12e137]:
+                    - generic [ref=f12e138]: 源码未公开
+                    - generic [aria-hidden] [ref=f12e139]: 打开作品
+                - article [ref=f12e140]:
+                  - generic [ref=f12e141]:
+                    - generic [ref=f12e142]: TypeScript
+                    - generic [ref=f12e143]: 0 stars
+                  - heading [level=4] [ref=f12e144]:
+                    - link "BeenHere · 来过" [ref=f12e145] [cursor=pointer]:
+                      - /url: https://beenhere.plutokeating.beer/
+                  - paragraph [ref=f12e149]: 保存普通人的真实采访，让记录可以认领、修订与撤回A public archive of everyday conversations
+                  - generic [ref=f12e150]:
+                    - link "查看 BeenHere · 来过 的源码" [ref=f12e151] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.BeenHere
+                      - generic [ref=f12e152]: 查看源码
+                    - generic [aria-hidden] [ref=f12e155]: 打开作品
+                - article [ref=f12e156]:
+                  - generic [ref=f12e157]:
+                    - generic [ref=f12e158]: TypeScript · Vue
+                    - generic [ref=f12e159]: 2 stars
+                  - heading [level=4] [ref=f12e160]:
+                    - link "WordToFlush" [ref=f12e161] [cursor=pointer]:
+                      - /url: https://wtf.plutokeating.beer/
+                  - paragraph [ref=f12e165]: AI 语义猜词网页游戏：单人练习、房号联机或随机匹配，猜得越近热度越高A semantic word-guessing web game — solo, private rooms or random matchmaking
+                  - generic [ref=f12e166]:
+                    - link "查看 WordToFlush 的源码" [ref=f12e167] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.WordToFlush
+                      - generic [ref=f12e168]: 查看源码
+                    - generic [aria-hidden] [ref=f12e171]: 打开作品
+                - article [ref=f12e172]:
+                  - generic [ref=f12e173]:
+                    - generic [ref=f12e174]: TypeScript · React · Three.js
+                    - generic [ref=f12e175]: 1 stars
+                  - heading [level=4] [ref=f12e176]:
+                    - link "Up2Down · 奔跑即故障" [ref=f12e177] [cursor=pointer]:
+                      - /url: https://up2down.plutokeating.beer/
+                  - paragraph [ref=f12e181]: 多人绘画赛跑派对游戏：分部位接力画出专属小马，腿长比例直接决定奔跑速度，输入房号即可联机竞速A multiplayer draw-your-own-steed racing game where leg proportions decide the speed
+                  - generic [ref=f12e182]:
+                    - link "查看 Up2Down · 奔跑即故障 的源码" [ref=f12e183] [cursor=pointer]:
+                      - /url: https://github.com/Hfy1313113/Up2Down
+                      - generic [ref=f12e184]: 查看源码
+                    - generic [aria-hidden] [ref=f12e187]: 打开作品
+            - region "效率和工具 7" [ref=f12e188]:
+              - generic [ref=f12e189]:
+                - heading "效率和工具 7" [level=3] [ref=f12e190]:
+                  - text: 效率和工具
+                  - generic [ref=f12e191]: "7"
+                - paragraph [ref=f12e192]: 实用工具与开源方案
+              - generic [ref=f12e193]:
+                - article [ref=f12e194]:
+                  - generic [ref=f12e195]:
+                    - generic [ref=f12e196]: Markdown
+                    - generic [ref=f12e197]: 0 stars
+                  - heading [level=4] [ref=f12e198]:
+                    - link "Project.Projects" [ref=f12e199] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.Projects
+                  - paragraph [ref=f12e203]: 跟着项目走的 AGENTS.md 规范：一句「接入规范」让 coding agent 按你的工程习惯干活，目录布局也有标准A portable AGENTS.md constitution that travels with each repository
+                  - generic [ref=f12e204]:
+                    - link "查看 Project.Projects 的源码" [ref=f12e205] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.Projects
+                      - generic [ref=f12e206]: 查看源码
+                    - generic [aria-hidden] [ref=f12e209]: 查看项目
+                - article [ref=f12e210]:
+                  - generic [ref=f12e211]:
+                    - generic [ref=f12e212]: TypeScript · Dart
+                    - generic [ref=f12e213]: 3 stars
+                  - heading [level=4] [ref=f12e214]:
+                    - link "Quetzal" [ref=f12e215] [cursor=pointer]:
+                      - /url: https://quetzal.plutokeating.beer/
+                  - paragraph [ref=f12e219]: 让 AI agent 住进旧手机：自主作息、感知身体，记忆通过 Git 跨设备延续An embodied AI agent runtime with a body clock and Git-synced memory across devices
+                  - generic [ref=f12e220]:
+                    - link "查看 Quetzal 的源码" [ref=f12e221] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.Quetzal
+                      - generic [ref=f12e222]: 查看源码
+                    - generic [aria-hidden] [ref=f12e225]: 查看项目
+                - article [ref=f12e226]:
+                  - generic [ref=f12e227]:
+                    - generic [ref=f12e228]: TypeScript
+                    - generic [ref=f12e229]: 45 stars
+                  - heading [level=4] [ref=f12e230]:
+                    - link "dsh-lark-bot" [ref=f12e231] [cursor=pointer]:
+                      - /url: https://dsh-lark-bot.plutokeating.beer/
+                  - paragraph [ref=f12e235]: 把 DeepSeek Harness 接入飞书：扫码绑定、流式卡片与并行任务Use a coding agent directly from Feishu/Lark
+                  - generic [ref=f12e236]:
+                    - link "查看 dsh-lark-bot 的源码" [ref=f12e237] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/dsh-lark-bot
+                      - generic [ref=f12e238]: 查看源码
+                    - generic [aria-hidden] [ref=f12e241]: 查看项目
+                - article [ref=f12e242]:
+                  - generic [ref=f12e243]:
+                    - generic [ref=f12e244]: Python
+                    - generic [ref=f12e245]: 2 stars
+                  - heading [level=4] [ref=f12e246]:
+                    - link "Milano Library" [ref=f12e247] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.MilanoLibrary
+                  - paragraph [ref=f12e251]: 无数据库的视频资料库与重组编译器Database-less video vault and recomposition compiler
+                  - generic [ref=f12e252]:
+                    - link "查看 Milano Library 的源码" [ref=f12e253] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.MilanoLibrary
+                      - generic [ref=f12e254]: 查看源码
+                    - generic [aria-hidden] [ref=f12e257]: 查看项目
+                - article [ref=f12e258]:
+                  - generic [ref=f12e259]:
+                    - generic [ref=f12e260]: Python · TypeScript
+                    - generic [ref=f12e261]: 0 stars
+                  - heading [level=4] [ref=f12e262]:
+                    - link "PlutoWiFi" [ref=f12e263] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.Pluto-WiFi
+                  - paragraph [ref=f12e267]: ZeroTier 私有网络管理看板的开源实现Open-source private network dashboard
+                  - generic [ref=f12e268]:
+                    - link "查看 PlutoWiFi 的源码" [ref=f12e269] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.Pluto-WiFi
+                      - generic [ref=f12e270]: 查看源码
+                    - generic [aria-hidden] [ref=f12e273]: 查看项目
+                - article [ref=f12e274]:
+                  - generic [ref=f12e275]:
+                    - generic [ref=f12e276]: Shell
+                    - generic [ref=f12e277]: 1 stars
+                  - heading [level=4] [ref=f12e278]:
+                    - link "quickToMyEnv" [ref=f12e279] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/quickToMyEnv
+                  - paragraph [ref=f12e283]: 在新电脑上快速重建熟悉的 Linux 环境Rebuild a familiar Linux environment
+                  - generic [ref=f12e284]:
+                    - link "查看 quickToMyEnv 的源码" [ref=f12e285] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/quickToMyEnv
+                      - generic [ref=f12e286]: 查看源码
+                    - generic [aria-hidden] [ref=f12e289]: 查看项目
+                - article [ref=f12e290]:
+                  - generic [ref=f12e291]:
+                    - generic [ref=f12e292]: Shell
+                    - generic [ref=f12e293]: 0 stars
+                  - heading [level=4] [ref=f12e294]:
+                    - link "autoTmux" [ref=f12e295] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/autoTmux
+                  - paragraph [ref=f12e299]: 登录 Shell 时自动启用 tmuxAutomatically start tmux on shell login
+                  - generic [ref=f12e300]:
+                    - link "查看 autoTmux 的源码" [ref=f12e301] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/autoTmux
+                      - generic [ref=f12e302]: 查看源码
+                    - generic [aria-hidden] [ref=f12e305]: 查看项目
+            - region "学习类 5" [ref=f12e306]:
+              - generic [ref=f12e307]:
+                - heading "学习类 5" [level=3] [ref=f12e308]:
+                  - text: 学习类
+                  - generic [ref=f12e309]: "5"
+                - paragraph [ref=f12e310]: 交互式课程与学习资料
+              - generic [ref=f12e311]:
+                - article [ref=f12e312]:
+                  - generic [ref=f12e313]:
+                    - generic [ref=f12e314]: Markdown
+                    - generic [ref=f12e315]: 1 stars
+                  - heading [level=4] [ref=f12e316]:
+                    - link "plusOne" [ref=f12e317] [cursor=pointer]:
+                      - /url: https://plusone.plutokeating.beer/
+                  - paragraph [ref=f12e321]: 从零开始学习 AI 应用开发的成长路线图A practical path into AI application development
+                  - generic [ref=f12e322]:
+                    - link "查看 plusOne 的源码" [ref=f12e323] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.plusOne
+                      - generic [ref=f12e324]: 查看源码
+                    - generic [aria-hidden] [ref=f12e327]: 查看项目
+                - article [ref=f12e328]:
+                  - generic [ref=f12e329]:
+                    - generic [ref=f12e330]: HTML
+                    - generic [ref=f12e331]: 域名配置中
+                  - heading [level=4] [ref=f12e333]:
+                    - link "Insight" [ref=f12e334] [cursor=pointer]:
+                      - /url: https://insight.milanolibrary.plutokeating.beer/
+                  - paragraph [ref=f12e338]: 多章节文献解读、批判性评述与实践指导；新域名配置中A bilingual research commentary wiki
+                  - generic [ref=f12e339]:
+                    - link "查看 Insight 的源码" [ref=f12e340] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.Insight
+                      - generic [ref=f12e341]: 查看源码
+                    - generic [aria-hidden] [ref=f12e344]: 查看项目
+                - article [ref=f12e345]:
+                  - generic [ref=f12e346]:
+                    - generic [ref=f12e347]: TypeScript
+                    - generic [ref=f12e348]: 0 stars
+                  - heading [level=4] [ref=f12e349]:
+                    - link "calculusii" [ref=f12e350] [cursor=pointer]:
+                      - /url: https://calculusii.milanolibrary.plutokeating.beer/
+                  - paragraph [ref=f12e354]: 高等数学（二）交互式备考资料Interactive Calculus II review
+                  - generic [ref=f12e355]:
+                    - link "查看 calculusii 的源码" [ref=f12e356] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/calculus_II
+                      - generic [ref=f12e357]: 查看源码
+                    - generic [aria-hidden] [ref=f12e360]: 查看项目
+                - article [ref=f12e361]:
+                  - generic [ref=f12e362]:
+                    - generic [ref=f12e363]: HTML
+                    - generic [ref=f12e364]: 0 stars
+                  - heading [level=4] [ref=f12e365]:
+                    - link "deeplearning" [ref=f12e366] [cursor=pointer]:
+                      - /url: https://deeplearning.milanolibrary.plutokeating.beer/
+                  - paragraph [ref=f12e370]: 深度学习与计算机视觉交互式备考网站Deep learning and computer vision exam prep
+                  - generic [ref=f12e371]:
+                    - link "查看 deeplearning 的源码" [ref=f12e372] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/deepLearning
+                      - generic [ref=f12e373]: 查看源码
+                    - generic [aria-hidden] [ref=f12e376]: 查看项目
+                - article [ref=f12e377]:
+                  - generic [ref=f12e378]:
+                    - generic [ref=f12e379]: Python · TypeScript
+                    - generic [ref=f12e380]: 0 stars
+                  - heading [level=4] [ref=f12e381]:
+                    - link "computernetwork" [ref=f12e382] [cursor=pointer]:
+                      - /url: https://computernetwork.milanolibrary.plutokeating.beer/
+                  - paragraph [ref=f12e386]: 计算机网络知识速览与交互式测验Computer networking review and quizzes
+                  - generic [ref=f12e387]:
+                    - link "查看 computernetwork 的源码" [ref=f12e388] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/computerNetwork
+                      - generic [ref=f12e389]: 查看源码
+                    - generic [aria-hidden] [ref=f12e392]: 查看项目
+            - region "技术开源与源码分享 3" [ref=f12e393]:
+              - generic [ref=f12e394]:
+                - heading "技术开源与源码分享 3" [level=3] [ref=f12e395]:
+                  - text: 技术开源与源码分享
+                  - generic [ref=f12e396]: "3"
+                - paragraph [ref=f12e397]: 设备改造与系统移植
+              - generic [ref=f12e398]:
+                - article [ref=f12e399]:
+                  - generic [ref=f12e400]:
+                    - generic [ref=f12e401]: C
+                    - generic [ref=f12e402]: 1 stars
+                  - heading [level=4] [ref=f12e403]:
+                    - link "Project.Villy" [ref=f12e404] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.Villy
+                  - paragraph [ref=f12e408]: 将小米初代扫地机器人改造为可运行 Linux 的机器人底盘Linux robot chassis from a first-generation robot vacuum
+                  - generic [ref=f12e409]:
+                    - link "查看 Project.Villy 的源码" [ref=f12e410] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.Villy
+                      - generic [ref=f12e411]: 查看源码
+                    - generic [aria-hidden] [ref=f12e414]: 查看项目
+                - article [ref=f12e415]:
+                  - generic [ref=f12e416]:
+                    - generic [ref=f12e417]: Shell
+                    - generic [ref=f12e418]: 1 stars
+                  - heading [level=4] [ref=f12e419]:
+                    - link "Project.MiPad2Xubuntu" [ref=f12e420] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.MiPad2Xubuntu
+                  - paragraph [ref=f12e424]: 小米平板 2 的 Xubuntu 24.04 移植工具与指南Xubuntu 24.04 port and toolkit for the Mi Pad 2
+                  - generic [ref=f12e425]:
+                    - link "查看 Project.MiPad2Xubuntu 的源码" [ref=f12e426] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.MiPad2Xubuntu
+                      - generic [ref=f12e427]: 查看源码
+                    - generic [aria-hidden] [ref=f12e430]: 查看项目
+                - article [ref=f12e431]:
+                  - generic [ref=f12e432]:
+                    - generic [ref=f12e433]: Shell
+                    - generic [ref=f12e434]: 0 stars
+                  - heading [level=4] [ref=f12e435]:
+                    - link "Project.GT" [ref=f12e436] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.GT
+                  - paragraph [ref=f12e440]: 为 Samsung GT-I9082i 移植 Debian/LinuxDebian armhf port for the Samsung GT-I9082i
+                  - generic [ref=f12e441]:
+                    - link "查看 Project.GT 的源码" [ref=f12e442] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/Project.GT
+                      - generic [ref=f12e443]: 查看源码
+                    - generic [aria-hidden] [ref=f12e446]: 查看项目
+            - region "嵌入式开发 1" [ref=f12e447]:
+              - generic [ref=f12e448]:
+                - heading "嵌入式开发 1" [level=3] [ref=f12e449]:
+                  - text: 嵌入式开发
+                  - generic [ref=f12e450]: "1"
+                - paragraph [ref=f12e451]: 硬件交互实践
+              - article [ref=f12e453]:
+                - generic [ref=f12e454]:
+                  - generic [ref=f12e455]: C
+                  - generic [ref=f12e456]: 1 stars
+                - heading [level=4] [ref=f12e457]:
+                  - link "Project.LightsUP" [ref=f12e458] [cursor=pointer]:
+                    - /url: https://github.com/PlutoKeating/Project.LightsUP
+                - paragraph [ref=f12e462]: STM32F1XX 蜂鸣器与 RGB LED 演示项目STM32 sound and LED demo
+                - generic [ref=f12e463]:
+                  - link "查看 Project.LightsUP 的源码" [ref=f12e464] [cursor=pointer]:
+                    - /url: https://github.com/PlutoKeating/Project.LightsUP
+                    - generic [ref=f12e465]: 查看源码
+                  - generic [aria-hidden] [ref=f12e468]: 查看项目
+            - region "共创项目 2" [ref=f12e469]:
+              - generic [ref=f12e470]:
+                - heading "共创项目 2" [level=3] [ref=f12e471]:
+                  - text: 共创项目
+                  - generic [ref=f12e472]: "2"
+                - paragraph [ref=f12e473]: 注明上游与自己的参与
+              - generic [ref=f12e474]:
+                - article [ref=f12e475]:
+                  - generic [ref=f12e476]:
+                    - generic [ref=f12e477]: Open Source
+                    - generic [ref=f12e478]: 1 stars
+                  - heading [level=4] [ref=f12e479]:
+                    - link "mimocode-telegram-bot" [ref=f12e480] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/mimocode-telegram-bot
+                  - paragraph [ref=f12e484]:
+                    - text: 原仓库
+                    - link "morandot/mimocode-telegram-bot" [ref=f12e485] [cursor=pointer]:
+                      - /url: https://github.com/morandot/mimocode-telegram-bot
+                    - text: "：通过 Telegram 控制 MiMoCode 编程代理Upstream: control a MiMoCode coding agent from Telegram"
+                  - generic [ref=f12e486]:
+                    - link "查看 mimocode-telegram-bot 的源码" [ref=f12e487] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/mimocode-telegram-bot
+                      - generic [ref=f12e488]: 查看源码
+                    - generic [aria-hidden] [ref=f12e491]: 查看项目
+                - article [ref=f12e492]:
+                  - generic [ref=f12e493]:
+                    - generic [ref=f12e494]: Open Source
+                    - generic [ref=f12e495]: 0 stars
+                  - heading [level=4] [ref=f12e496]:
+                    - link "AI_NovelGenerator_remix_PK" [ref=f12e497] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/AI_NovelGenerator_remix_PK
+                  - paragraph [ref=f12e501]:
+                    - text: 基于
+                    - link "YILING0013/AI_NovelGenerator" [ref=f12e502] [cursor=pointer]:
+                      - /url: https://github.com/YILING0013/AI_NovelGenerator
+                    - text: 的长篇小说生成衍生版本A fork for multi-chapter novel generation
+                  - generic [ref=f12e503]:
+                    - link "查看 AI_NovelGenerator_remix_PK 的源码" [ref=f12e504] [cursor=pointer]:
+                      - /url: https://github.com/PlutoKeating/AI_NovelGenerator_remix_PK
+                      - generic [ref=f12e505]: 查看源码
+                    - generic [aria-hidden] [ref=f12e508]: 查看项目
+      - region "代码轨迹" [ref=f12e509]:
+        - generic [ref=f12e510]:
+          - generic [ref=f12e511]:
+            - heading "代码轨迹" [level=2] [ref=f12e512]
+            - paragraph [ref=f12e513]: 小步提交，持续生长。
+          - generic [ref=f12e514]:
+            - generic [aria-hidden] [ref=f12e515]: ">"
+            - generic [ref=f12e516]: GitHub / PlutoKeating
+            - generic [ref=f12e517]: 贡献记录
+          - region "GitHub 贡献热力图，可横向滚动" [ref=f12e518]:
+            - img "PlutoKeating 的 GitHub 贡献热力图" [ref=f12e519]
+          - generic [ref=f12e520]:
+            - generic [ref=f12e521]:
+              - heading "持续连接，持续构建。" [level=3] [ref=f12e522]
+              - paragraph [ref=f12e523]: GitHub 主页浏览量、关注者、星标与连续提交记录。
+              - link "查看 GitHub 档案" [ref=f12e524] [cursor=pointer]:
+                - /url: https://github.com/PlutoKeating
+            - generic [ref=f12e528]:
+              - img "GitHub 主页浏览量"
+              - img "GitHub 关注者数量" [ref=f12e529]
+              - img "GitHub 星标总数" [ref=f12e530]
+              - img "GitHub 连续提交统计" [ref=f12e531]
+      - region "有想法？一起聊聊。" [ref=f12e532]:
+        - generic [ref=f12e533]:
+          - heading "有想法？一起聊聊。" [level=2] [ref=f12e534]
+          - paragraph [ref=f12e535]: 关于项目、技术或新的可能性，欢迎来信。
+          - link "PlutoKeating@outlook.com" [ref=f12e538] [cursor=pointer]:
+            - /url: mailto:PlutoKeating@outlook.com
+    - contentinfo [ref=f12e539]:
+      - generic [ref=f12e540]:
+        - generic [ref=f12e541]: That is to make positive impacts on the world :)
+        - generic [ref=f12e542]:
+          - link "PlutoKeating" [ref=f12e543] [cursor=pointer]:
+            - /url: "#top"
+          - generic [ref=f12e544]: © 2026

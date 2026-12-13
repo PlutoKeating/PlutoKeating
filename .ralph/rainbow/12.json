@@ -1,0 +1,7 @@
+{
+  "name": "Quadra 菜单栏",
+  "colors": ["#51B842", "#F2BC18", "#FF872C", "#FA4046", "#BA50B4", "#168FEF"],
+  "shadow": "1px 1px 0 rgba(62, 48, 69, 0.34)",
+  "reason": "借用 macintosh.js 再现的 Mac OS 8 桌面语境，把 PlutoKeating 当作菜单栏里的小标识。暖白底上用金黄区分纸色，用朱红与偏冷的亮蓝分别压住中段和底边。六段水平硬切，只向右下错开一像素投影，不描边。色序依题设，HEX 均为本次提案；复刻截图仅作桌面环境参考，未用于采色。",
+  "sources": ["https://raw.githubusercontent.com/felixrieseberg/macintosh.js/master/README.md", "https://user-images.githubusercontent.com/1426799/88612692-a1d81a00-d040-11ea-85c9-c64142c503d5.jpg"]
+}

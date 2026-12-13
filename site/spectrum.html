@@ -1,0 +1,6 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PlutoKeating · 20 组字标打样</title><link rel="stylesheet" href="/style.css"><style>
+body{background:#fffcf7;color:#292331;padding:24px;font-family:Sora,sans-serif}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:8px;max-width:1180px}article{padding:12px;border-bottom:1px solid #cec7bd}small{display:block;color:#534953;font:13px/1.5 sans-serif}.sample{font:600 26px/1.4 Sora,sans-serif;letter-spacing:-.025em;background-clip:text;color:transparent}h1{font-size:22px;margin-bottom:14px}
+</style><h1>亮色导航字标 · 同尺寸打样</h1><main></main><script>
+document.title='PlutoKeating · 百组原色打样';document.querySelector('h1').textContent='100 组六色横纹 · 无描边';
+for(let row=0;row<10;row++)for(let col=0;col<10;col++){const n=row*10+col+1,a=document.createElement('article'),s=document.createElement('span');a.innerHTML=`<small>${String(n).padStart(3,'0')}</small>`;s.className='sample qz-wordmark';s.textContent='PlutoKeating';const h=[116,47,22,355,293,205],l=[45,52,53,50,46,48];h.forEach((v,i)=>s.style.setProperty(`--qz-spectrum-${i+1}`,`hsl(${v+(col-5)*.9} ${77+col*2}% ${l[i]+(row-5)*2}%)`));a.append(s);document.querySelector('main').append(a)}
+</script></html>

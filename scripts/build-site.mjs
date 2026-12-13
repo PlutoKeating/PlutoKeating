@@ -1,4 +1,4 @@
-import { readFile, writeFile, mkdir, copyFile, readdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, copyFile, readdir, rm } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -87,6 +87,11 @@ const html = template
 const system = path.join(root, 'Quetzalcoatl design system');
 await mkdir(output, { recursive: true });
 await writeFile(path.join(output, 'index.html'), html);
+await writeFile(path.join(output, 'morning.html'), html
+  .replace('data-theme="dark"', 'data-theme="morning"')
+  .replace('content="#000000"', 'content="#fffcf7"')
+  .replace('<a href="/morning.html">亮色版</a>', '<a href="/">暗色版</a>'));
+for (const obsolete of ['spectrum.html', 'rainbow-study.html', 'morning.css']) await rm(path.join(output, obsolete), { force: true });
 for (const file of ['app.js', 'favicon.ico', 'pluto-portrait.jpg', '_headers']) {
   await copyFile(path.join(root, 'site', file), path.join(output, file));
 }

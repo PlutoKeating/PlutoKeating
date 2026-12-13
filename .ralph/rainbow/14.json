@@ -1,0 +1,7 @@
+{
+  "name": "庭院日光 · Apple Stage",
+  "colors": ["#65BD38", "#F4C625", "#FF852E", "#FA3945", "#AD50C6", "#008FF0"],
+  "shadow": "0 1px 0 rgb(65 57 83 / 32%)",
+  "reason": "2019 年 AppleWeb 访谈中，Ive 提到舞台上各条彩拱随日光彼此映色。把独立拱面转译成 PlutoKeating 字内六条水平硬带：金黄在暖白底上保持轮廓，橙与偏冷的亮红相邻，紫与晴空蓝收尾。字底只留一像素硬影，不描边。六个 HEX 均为本次屏幕配色，未从照片取样，也未采用网上重建色表；报道未提供舞台标准色或 1977 年标志色值。",
+  "sources": ["https://www.cultofmac.com/news/apple-stage-rainbow"]
+}

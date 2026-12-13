@@ -1,0 +1,10 @@
+{
+  "name": "沙色机壳上的彩章",
+  "colors": ["#55BE49", "#F6C323", "#FF8725", "#FA3347", "#AD45BF", "#008EF5"],
+  "shadow": "0 1px 0 rgba(70, 50, 38, 0.32)",
+  "reason": "V&A 的 Apple II（CD.42-2018）记录了浅沙色机壳，以及小写 apple 左侧的彩色徽记；System Source 馆藏说明将机壳上的彩虹条纹与彩色图形能力联系起来。把徽记的色带放大到 PlutoKeating 笔画内，六色水平硬切。黄带偏金，和暖白底拉开距离；朱红略偏冷，与橙带分开，底边用亮蓝和向下 1px 的棕灰硬影收住，不描边。六个 HEX 均为本次屏幕提案，未采用网络复原色；V&A 所列 Pantone 453 仅指机壳。",
+  "sources": [
+    "https://collections.vam.ac.uk/item/O1461690/apple-ii-apple-ii-computer-steve-jobs/",
+    "https://museumlegacy.syssrc.com/artifact/exhibits/410/"
+  ]
+}

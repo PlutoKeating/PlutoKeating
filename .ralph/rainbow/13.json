@@ -1,0 +1,7 @@
+{
+  "name": "周年彩铅盒",
+  "colors": ["#68C944", "#F4C323", "#FF892B", "#FA3947", "#B144CB", "#1686F5"],
+  "shadow": "0 1px 0 rgba(77, 48, 75, 0.22)",
+  "reason": "Apple 50 周年主视觉把彩虹苹果画成彩铅素描。PlutoKeating 只借彩铅并排的色感：把颗粒收成六道水平硬带，让小字号里的颜色保持完整。暖白底上用金黄拉开纸色与黄带，鲜红隔开橙紫，末道亮蓝用一像素短影收住字脚，无描边。六个 HEX 均为本次屏幕提案，未从周年图取样，也未采用网上重建色值。",
+  "sources": ["https://www.apple.com/newsroom/2026/03/apple-to-celebrate-50-years-of-thinking-different/"]
+}

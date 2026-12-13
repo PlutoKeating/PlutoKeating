@@ -1,0 +1,7 @@
+{
+  "name": "晴空招牌",
+  "colors": ["#60BD43", "#FFBD27", "#FF832D", "#FA353F", "#B749AF", "#008BF0"],
+  "shadow": "0 1px 0 rgb(57 39 32 / 22%)",
+  "reason": "Janoff 工作室档案记载了为 1977 年 Apple II 发布制作彩条标志与招牌的经过；网页配图是数字参考，页面未给出当年的色值规范。为暖白导航重配六色：金黄与橙红之间保留清晰分界，亮蓝压住字脚。六道等高水平硬带贯穿 PlutoKeating，全字不描边，仅下移一像素暖灰影。这组六个 HEX 均为本次提案。",
+  "sources": ["https://www.robjanoff.com/applelogo"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "白盒侧标",
+  "colors": ["#57B841", "#F6C32E", "#FF8A24", "#F23839", "#B345A2", "#008FE6"],
+  "shadow": "0 1px 0 rgba(92, 57, 35, 0.25)",
+  "reason": "1986 年澳洲购入的 Apple IIc 白盒照片里，正面左上角的小彩标与黑色型号并排，侧面白底上的独立彩标更醒目。把侧标的效果移到 PlutoKeating：六色切成边缘齐整的水平硬带，黄色偏金以区别暖白底，亮朱红与偏青的亮蓝在小字号下仍有清楚的色相差，只留向下 1px 的硬投影，不描边。照片记录的是 IIc 系列实物；六个 HEX 均为本次屏幕提案，未使用网上重建色值，也不能据此还原 1977 年首代纸盒的油墨。",
+  "sources": ["https://www.cvxmelody.net/Apple_II_Vintage_Library_and_Videos.htm", "https://www.cvxmelody.net/Apple_IIc_white_retail_box_Australia_1986.jpg"]
+}

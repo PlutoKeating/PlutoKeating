@@ -1,0 +1,12 @@
+{
+  "name": "从专色到屏幕",
+  "colors": ["#69BF29", "#FFC52A", "#FF791E", "#F52643", "#B12DAF", "#008FEB"],
+  "shadow": "0.5px 1px 0 rgba(60, 40, 53, 0.24)",
+  "reason": "Apple 标识指南提醒，四色印刷只能近似再现指定专色。以 Commons 的数字重绘为屏幕参照，把其中的深红 #CF0F2B 提亮为樱桃红，把青蓝 #00A1DE 调向更纯的蓝，让最下方的细横带与紫带分开。暖白底上用六段水平硬切和向下 1px 的短影保留字形，不描边。六个 sRGB 值均为 PlutoKeating 打样选色，未经原印样测色。",
+  "sources": [
+    "https://archive.org/download/acapllig/3_AppleIdentityGuide_djvu.txt",
+    "https://commons.wikimedia.org/wiki/File:Apple_Computer_Logo_rainbow.svg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/84/Apple_Computer_Logo_rainbow.svg",
+    "https://www.w3.org/Graphics/Color/sRGB.html"
+  ]
+}

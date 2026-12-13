@@ -1,0 +1,10 @@
+{
+  "name": "两行像素",
+  "colors": ["#31B638", "#F4BC09", "#FF801A", "#FF3040", "#C538B8", "#1674FF"],
+  "shadow": "0 1px 0 rgba(48, 36, 69, 0.28)",
+  "reason": "Mac OS 8.1 菜单苹果的社区提取图只有 16×16 像素，黄、橙各占两行。借用这种窄而清楚的水平硬带：暖白底上把纯黄收成金黄，让橙与亮红分开；底带用电蓝，向下只投一像素硬影，保留字腔。六个 HEX 均为本案调色，提取图不代表 1977 年印刷标准。",
+  "sources": [
+    "https://raw.githubusercontent.com/ryokun6/ryos/main/public/resources/classic-mac-icon-catalogs/mac-os-8/system/system-apple-menu-system.png",
+    "https://developer.apple.com/news/?id=3sgp4ps7"
+  ]
+}

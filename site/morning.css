@@ -1,0 +1,8 @@
+/* Profile-specific daylight treatments. */
+html[data-theme="morning"] {
+  & .overview-figure { color: var(--qz-ink); }
+  & .project-card:hover .project-title svg,
+  & .card-description a:hover,
+  & .stat-fallback:hover { color: var(--qz-link-hover); }
+  & .activity-chart { background: #171519; }
+}

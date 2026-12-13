@@ -1,0 +1,10 @@
+{
+  "name": "六色套印",
+  "colors": ["#75BD21", "#FFC728", "#FF661C", "#F32240", "#B01CAB", "#009FF5"],
+  "shadow": "0 1px 0 rgba(58, 33, 47, 0.28)",
+  "reason": "Commons 将原标识追溯至 Rob Janoff 的 1977 年设计，来源栏指向 1993 年色彩资料。所读 SVG 用单一轮廓裁切六层平色，自上而下的填色为 #75BD21、#FFC728、#FF661C、#CF0F2B、#B01CAB、#00A1DE；这些是后期数字复刻值。本提案保留绿、黄、橙、紫，只将红提亮、将青蓝推向饱和亮蓝。六道水平硬带贯穿 PlutoKeating 全词，在暖白底上配向下 1px 的无模糊短影，不描边。",
+  "sources": [
+    "https://commons.wikimedia.org/wiki/File:Apple_Computer_Logo_rainbow.svg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/84/Apple_Computer_Logo_rainbow.svg"
+  ]
+}

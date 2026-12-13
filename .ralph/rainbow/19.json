@@ -1,0 +1,10 @@
+{
+  "name": "三号楼东墙",
+  "colors": ["#64BC3C", "#F6BF19", "#FF822C", "#F43743", "#AF48AC", "#078EE8"],
+  "shadow": "0.5px 1px 0 rgba(62, 47, 37, 0.28)",
+  "reason": "Bonhams 记载，库比蒂诺总部三号楼东墙的大招牌在硬泡沫板上贴了六色乙烯基膜。PlutoKeating 字标借用这种材料分工：绿、黄、橙、红、紫、蓝各占一道平整硬带，短而无模糊的落影表现板厚，不描边。暖白底上，黄色向金黄收，红色与底部天蓝保持鲜亮。旧件已有户外磨损，六个 HEX 均为此次屏幕提案，未采用网页重建值，也不代表 1977 年官方色值。",
+  "sources": [
+    "https://www.bonhams.com/auction/21652/lot/187/apple-computer-inc/",
+    "https://www.theverge.com/2014/5/19/5730390/original-rainbow-apple-signs-from-cupertino-hq-go-up-for-auction"
+  ]
+}

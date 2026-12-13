@@ -1,0 +1,7 @@
+{
+  "name": "热升华指令键",
+  "colors": ["#62BB42", "#F5BE13", "#FF8421", "#FA3447", "#AD4EB3", "#008EE8"],
+  "shadow": "0 1px 0 rgba(69, 54, 46, 0.25)",
+  "reason": "把单枚复刻指令键上的小彩标放大成 PlutoKeating：六道水平硬带贯穿整行，金黄在暖白底上留出边界，西瓜红略偏粉，与相邻橙带分开；湖蓝收住字脚。仅向下投一像素暖灰硬影，模拟键帽前缘，不描边。KBDfans 的 Retro Rainbow 是当代键帽参考；六个屏幕色值均为本方案自选，未采用网上重建值，也无 1977 年原始色样支持精确比色。",
+  "sources": ["https://kbdfans.com/products/retro-rainbow"]
+}

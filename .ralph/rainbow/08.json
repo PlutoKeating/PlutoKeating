@@ -1,0 +1,7 @@
+{
+  "name": "白棉 T 恤 · 钴蓝折线",
+  "colors": ["#54B83E", "#F6C52A", "#FF882C", "#FF3544", "#B342B5", "#266BFF"],
+  "shadow": "0.5px 1px 0 rgba(48, 40, 82, 0.26)",
+  "reason": "1986/87 年《The Apple Collection》第 21 页下图里，两件白棉 T 恤的彩色 Apple 字样下都有一道醒目的蓝色折线。PlutoKeating 借用这道蓝的压底作用：在暖白底上把绿、金黄、橙、亮红、紫、钴蓝排成六条水平硬带，用短而无模糊的投影托住底边，不加描边。原图的字母各有图案，并非六条色带；这里的六个 HEX 均为屏幕提案，未经校色的扫描图不能证明当年油墨的精确颜色。",
+  "sources": ["https://archive.org/download/apple-collection-86/21_PpLv1.jpeg"]
+}

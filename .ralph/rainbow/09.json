@@ -1,0 +1,10 @@
+{
+  "name": "纸背六色贴",
+  "colors": ["#59BB39", "#FFC62F", "#FF8627", "#F43539", "#AA409F", "#008FE5"],
+  "shadow": "0 1px 0 rgba(89, 63, 46, 0.28)",
+  "reason": "参考持有人拍摄的纸背贴纸：彩带横切果身，底部一小段蓝仍能收住轮廓。移到 PlutoKeating 细笔画上，用偏金的黄与偏青的亮蓝拉开暖白底上的层次，朱红和莓紫清楚分带；只在下缘留一像素暖灰硬影，不描边。照片偏暗，六个 HEX 均为此次屏幕提案，未按照片取样，也未采用网络复刻色值。",
+  "sources": [
+    "https://forums.macrumors.com/threads/i-just-found-a-vintage-rainbow-apple-sticker.1099750/",
+    "https://forums.macrumors.com/data/attachments/230/230958-c4649892d793a1184e2ad61ddce7d313.jpg?hash=xGSYkteToR"
+  ]
+}

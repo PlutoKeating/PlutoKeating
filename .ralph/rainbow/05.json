@@ -1,0 +1,10 @@
+{
+  "name": "白纸红苹果",
+  "colors": ["#70BC43", "#F4BB19", "#FF831E", "#F53839", "#AE45AC", "#087FF3"],
+  "shadow": "0 1px 0 rgb(78 48 35 / 25%)",
+  "reason": "1977 年 Apple II 宣传册封面用白纸托起一枚红苹果。沿用这个视觉重心：PlutoKeating 的第四条用鲜红，第二条用偏金的黄，让它在暖白底上仍有边界；末条用亮蓝收住字脚。六色铺成水平硬带，不描边，下移一像素的暖褐投影模拟字脚接触纸面的感觉。馆藏说明可证实封面构图和四色印刷；这些 HEX 均为本次屏幕提案，未采用网络重建色值。",
+  "sources": [
+    "https://www.computerhistory.org/brochures/doc-43729572aadaf/",
+    "https://studyoldads.com/ad/apple-ii-simplicity"
+  ]
+}

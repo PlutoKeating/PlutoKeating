@@ -1,0 +1,10 @@
+{
+  "name": "六色石印",
+  "colors": ["#44B844", "#FFBF16", "#FF8123", "#FA363F", "#AD42BA", "#147BF3"],
+  "shadow": "0 1px 0 rgb(48 38 70 / 28%)",
+  "reason": "借用 Paul Rand 为 IBM 设计的水平条纹节奏，让 PlutoKeating 的六条实色带共用一组清晰的水平切口。暖白底上用金黄拉开与纸色的距离，橙下接偏冷的朱红，让红带单独读得出来；末带用亮蓝收住字脚，下移一像素的紫灰影不包边。绿黄橙红紫蓝依题定的 Apple Computer 色序；六个 HEX 均为本次屏幕打样自选，未从网上重建图取色。芝加哥艺术博物馆将其藏本记为 1982 年白纸彩色石印，记录未提供油墨配方。",
+  "sources": [
+    "https://www.ibm.com/history/logo",
+    "https://api.artic.edu/api/v1/artworks/239908?fields=title,date_display,medium_display,color,artist_display"
+  ]
+}
