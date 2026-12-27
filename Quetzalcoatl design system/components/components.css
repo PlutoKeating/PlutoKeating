@@ -28,7 +28,6 @@
   top: 0;
   z-index: var(--qz-z-nav);
   height: var(--qz-nav-height);
-  border-bottom: 1px solid var(--qz-hairline);
   background: var(--qz-glass-nav);
   -webkit-backdrop-filter: blur(var(--qz-blur-nav));
   backdrop-filter: blur(var(--qz-blur-nav));
@@ -152,7 +151,7 @@
   font-size: var(--qz-text-meta);
   padding: 0.4rem 0.75rem;
   min-height: var(--qz-control-height);
-  border-radius: var(--qz-radius-sm);
+  border-radius: var(--qz-radius-pill);
   border: 1px solid var(--qz-line-control);
   color: var(--qz-ink-soft);
   transition: border-color var(--qz-duration-fast) var(--qz-ease), color var(--qz-duration-fast) var(--qz-ease);
@@ -346,7 +345,7 @@ html[dir="rtl"] .qz-dir-arrow {
   align-items: center;
   gap: 0.2rem;
   padding: 0.2rem;
-  border-radius: var(--qz-radius-lg);
+  border-radius: var(--qz-radius-pill);
   border: 1px solid var(--qz-hairline);
   background: var(--qz-glass-control);
 }
@@ -361,7 +360,7 @@ html[dir="rtl"] .qz-dir-arrow {
   font-weight: 500;
   padding: 0.5rem 0.95rem;
   min-height: var(--qz-control-height);
-  border-radius: var(--qz-radius-sm);
+  border-radius: var(--qz-radius-pill);
   transition: color var(--qz-duration-fast) var(--qz-ease), background var(--qz-duration-fast) var(--qz-ease);
 }
 
@@ -548,7 +547,6 @@ a.qz-segment {
 .qz-section,
 .qz-close {
   position: relative;
-  border-top: 1px solid var(--qz-hairline);
 }
 
 .qz-section {
@@ -557,21 +555,6 @@ a.qz-segment {
 
 .qz-close {
   padding: var(--qz-close-pad);
-}
-
-/* The section's top edge catches the fixed light as it passes */
-.qz-section::before,
-.qz-close::before {
-  content: "";
-  position: absolute;
-  top: -1px;
-  left: 10%;
-  right: 10%;
-  height: 1px;
-  pointer-events: none;
-  opacity: var(--qz-edge, 0.35);
-  background: var(--qz-specular-seam);
-  transition: opacity var(--qz-duration-instant) linear;
 }
 
 /* The section's body brightens slightly as it nears the horizon */
@@ -637,7 +620,56 @@ html[lang="ar"] .qz-monument {
   line-height: 1.28;
 }
 
-/* ═══ Hairline rail (the replacement for cards) ════════════════════════ */
+/* ═══ Cards ════════════════════════════════════════════════════════════
+   A soft tile for each item of a collection. The ground does the grouping;
+   the border is only there to hold the edge on a dim screen. */
+
+.qz-cards {
+  display: grid;
+  grid-template-columns: repeat(var(--qz-card-columns, 3), minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.qz-card {
+  min-width: 0;
+  padding: 1.6rem;
+  border: 1px solid var(--qz-hairline);
+  border-radius: var(--qz-radius-card);
+  background: var(--qz-card);
+  text-align: start;
+  transition: background var(--qz-duration-fast) var(--qz-ease), border-color var(--qz-duration-fast) var(--qz-ease);
+}
+
+.qz-card.is-link:hover {
+  background: var(--qz-card-hover);
+  border-color: var(--qz-line-control);
+}
+
+.qz-card h3,
+.qz-card h4 {
+  margin: 0;
+  font-weight: 500;
+  line-height: var(--qz-leading-cell-title);
+  color: #ffffff;
+}
+
+.qz-card p {
+  margin: 0;
+  font-size: var(--qz-text-ui);
+  line-height: var(--qz-leading-ui);
+  color: var(--qz-ink-support);
+}
+
+@media (max-width: 1023px) {
+  .qz-cards { --qz-card-columns: 2 !important; }
+}
+
+@media (max-width: 640px) {
+  .qz-cards { --qz-card-columns: 1 !important; }
+  .qz-card { padding: 1.35rem; }
+}
+
+/* ═══ Hairline rail (tabular facts that read across) ═══════════════════ */
 
 .qz-rail {
   display: grid;
@@ -1391,7 +1423,6 @@ html[dir="rtl"] .qz-rail.is-grid > .qz-cell {
 /* ═══ Footer ═══════════════════════════════════════════════════════════ */
 
 .qz-footer {
-  border-top: 1px solid var(--qz-hairline);
   padding: 2.25rem 0;
   font-size: var(--qz-text-caption);
   color: var(--qz-ink-secondary);
@@ -1575,8 +1606,6 @@ html[dir="rtl"] .qz-rail.is-grid > .qz-cell {
 }
 
 @media print {
-  .qz-section::before,
-  .qz-close::before,
   .qz-stage-rim,
   .qz-prose h2::after,
   .qz-seam {

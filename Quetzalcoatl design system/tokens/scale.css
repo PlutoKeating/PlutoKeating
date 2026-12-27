@@ -38,15 +38,17 @@
      720  compact root/gutter 820  four → two columns
      900  split stage stacks */
 
-  /* ── Radius: small, quiet, never pill-shaped containers ───────────── */
+  /* ── Radius: soft on every container and control ───────────────── */
   --qz-radius-xs: 3px;    /* scrollbar thumb                               */
-  --qz-radius-sm: 4px;    /* chips, tab segments, menu items               */
-  --qz-radius-md: 8px;    /* primary button, nav items                     */
-  --qz-radius-lg: 6px;    /* outline buttons, frames, popovers, code       */
-  --qz-radius-xl: 8px;    /* command / install bar                         */
-  --qz-radius-stage: 10px;/* top corners of a showcase stage only          */
+  --qz-radius-sm: 8px;    /* chips, menu items                             */
+  --qz-radius-md: 12px;   /* buttons, nav items                            */
+  --qz-radius-lg: 12px;   /* outline buttons, frames, popovers, code       */
+  --qz-radius-xl: 12px;   /* command / install bar                         */
+  --qz-radius-card: 10px; /* cards                                         */
+  --qz-radius-pill: 999px;/* segmented controls, language menu             */
+  --qz-radius-stage: 16px;/* top corners of a showcase stage only          */
   --qz-radius-device: 14px;/* phone screenshot frame                       */
-  --qz-radius-dot: 999px; /* LEDs, pins, rings — never buttons             */
+  --qz-radius-dot: 999px; /* LEDs, pins, rings                             */
 
   /* ── Stroke ───────────────────────────────────────────────────────── */
   --qz-stroke-hair: 1px;

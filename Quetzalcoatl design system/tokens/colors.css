@@ -44,6 +44,8 @@
   --qz-line-hover: rgba(255, 255, 255, 0.42);    /* hovered outline        */
 
   /* ── Fills (white at low alpha) ───────────────────────────────────── */
+  --qz-card: rgba(255, 255, 255, 0.032);         /* card ground            */
+  --qz-card-hover: rgba(255, 255, 255, 0.058);
   --qz-fill-hover: rgba(255, 255, 255, 0.035);
   --qz-fill-press: rgba(255, 255, 255, 0.05);
   --qz-fill-selected: rgba(255, 255, 255, 0.06);

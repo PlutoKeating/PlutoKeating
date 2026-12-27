@@ -26,6 +26,8 @@ html[data-theme="morning"] {
   --qz-line-rail: #4c394e48;
   --qz-line-control: #61545a80;
   --qz-line-mark: #705c6280;
+  --qz-card: #ffffffb8;
+  --qz-card-hover: #ffffff;
   --qz-fill-hover: #60404a0d;
   --qz-ice: #226378;
   --qz-amber: #97420c;
@@ -34,8 +36,8 @@ html[data-theme="morning"] {
 }
 
 :where(html[data-theme="morning"]) {
-  & .qz-dusk {background:linear-gradient(105deg,#ff9d70 1%,#ffc57c 11%,#ffe7ab 14%,transparent 14.15%),conic-gradient(from 250deg at 93% 18%,#aa94d7,transparent 39deg 350deg,#aa94d7) right top / 46% 85% no-repeat; mask-image:radial-gradient(ellipse 32% 45% at 8% 31%,black,transparent),radial-gradient(ellipse 34% 52% at 91% 20%,black,transparent)}
-  & .qz-display, & .qz-monument, & .qz-title, & .qz-cell h3, & .qz-prompt-quote, & .qz-milestones li.is-active, & .qz-segment[aria-current], & .qz-segment.is-active, & .qz-segment:hover, & .qz-nav-links>a:hover, & .qz-link-arrow:hover, & .qz-footer-links a:hover, & .qz-input input {color:var(--qz-ink)}
+  & .qz-dusk {background:radial-gradient(ellipse 34% 46% at 2% 30%,#ffb98a8c,#ffdca64d 48%,transparent 100%),radial-gradient(ellipse 38% 52% at 98% 16%,#b7a4e080,transparent 100%)}
+  & .qz-display, & .qz-monument, & .qz-title, & .qz-card h4, & .qz-cell h3, & .qz-prompt-quote, & .qz-milestones li.is-active, & .qz-segment[aria-current], & .qz-segment.is-active, & .qz-segment:hover, & .qz-nav-links>a:hover, & .qz-link-arrow:hover, & .qz-footer-links a:hover, & .qz-input input {color:var(--qz-ink)}
   & .qz-choice p, & .qz-milestones li {color:var(--qz-ink-secondary)}
   & .qz-choices, & .qz-choice+.qz-choice {border-color:var(--qz-line-rail)}
   & .qz-stage-rim {background:var(--qz-line-rail)}
