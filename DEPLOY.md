@@ -30,7 +30,7 @@
 - `/morning.html`（旧地址，应跳转到 `/`）
 - `/en/`、`/ar/`、`/fr/`、`/ru/`、`/es/`（其他语言）
 - `/app.js`
-- `/art/house.webp`
+- `/art/me.webp`
 - `/textures/paper.webp`
 - `/fonts/sora-latin-500-normal.woff2`
 - `/art/portrait.webp`（由 `site/pluto-portrait.jpg` 缩小而来）

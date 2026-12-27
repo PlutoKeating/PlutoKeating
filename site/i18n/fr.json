@@ -53,7 +53,7 @@
     "open": "Ouvrir",
     "view": "Voir le projet",
     "dev": "En développement",
-    "heroAlt": "Gouache : une vieille maison au petit matin, porte ouverte, quelqu’un balaie le perron",
+    "heroAlt": "Gouache : l’ombre de PlutoKeating, penché sur son téléphone, sur le sol ensoleillé devant une vieille maison",
     "shotAlt": "L’interface de {name}"
   },
   "months": [
@@ -98,7 +98,7 @@
     "learning": [
       "Apprentissage",
       "Apprendre",
-      "Quatre piles de livres près de la fenêtre, écrits en apprenant."
+      "La pile de livres près de la fenêtre, écrits en apprenant."
     ],
     "hardware": [
       "Matériel et portages",

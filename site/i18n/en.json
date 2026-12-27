@@ -53,7 +53,7 @@
     "open": "Open",
     "view": "View project",
     "dev": "In development",
-    "heroAlt": "Gouache painting: an old house in the early morning, door open, someone sweeping the front step",
+    "heroAlt": "Gouache: PlutoKeating's shadow, head bent over a phone, on the sunlit ground outside an old house",
     "shotAlt": "The {name} interface"
   },
   "months": [
@@ -98,7 +98,7 @@
     "learning": [
       "Learning",
       "Learning",
-      "Four piles of books by the window, written while learning."
+      "The pile of books by the window, written while learning."
     ],
     "hardware": [
       "Hardware & system ports",

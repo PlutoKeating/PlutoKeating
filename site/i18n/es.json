@@ -53,7 +53,7 @@
     "open": "Abrir",
     "view": "Ver proyecto",
     "dev": "En desarrollo",
-    "heroAlt": "Pintura en gouache: una casa antigua al amanecer, con la puerta abierta y alguien barriendo la entrada",
+    "heroAlt": "Gouache: la sombra de PlutoKeating, con la cabeza inclinada sobre el móvil, en el suelo soleado ante una casa antigua",
     "shotAlt": "La interfaz de {name}"
   },
   "months": [
@@ -98,7 +98,7 @@
     "learning": [
       "Aprendizaje",
       "Aprender",
-      "Cuatro pilas de libros junto a la ventana, escritos mientras aprendía."
+      "La pila de libros junto a la ventana, escritos mientras aprendía."
     ],
     "hardware": [
       "Hardware y adaptaciones",

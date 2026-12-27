@@ -201,7 +201,7 @@ function render(locale) {
     categoryLinks: sections.map(({ id, projects }) => `<a class="category-link is-${id}" href="#${id}"><span>${escapeHtml(locale.sections[id][1])}</span><span class="category-count">${projects.length}</span></a>`).join(''),
     projectSections: projectSections(locale),
     statImages: statImages(locale),
-    heroPainting: image('house', escapeHtml(ui.heroAlt), 'painting hero-painting').replace('loading="lazy"', 'fetchpriority="high"'),
+    heroPainting: image('me', escapeHtml(ui.heroAlt), 'painting hero-painting').replace('loading="lazy"', 'fetchpriority="high"'),
     nightPainting: image('night', '', 'night-painting'),
   };
   const text = {
