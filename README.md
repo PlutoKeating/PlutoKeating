@@ -105,7 +105,6 @@
 | 项目 Project | 简介 About | ⭐ | 技术 Stack |
 | :--- | :--- | :---: | :--- |
 | [Calculus · 微积分](https://calculus.milanolibrary.plutokeating.beer) | 从零开始的微积分，上下两册 59 讲：先讲要用的知识，再给步骤，最后走一遍考题<br>Calculus from zero in 59 short lessons: the idea, the steps, then a real exam question | — | JavaScript |
-| [Calculus II · 微积分 II](https://calculusii.milanolibrary.plutokeating.beer) | 高等数学（二）交互式备考资料 · [源码](https://github.com/PlutoKeating/calculus_II)<br>Interactive Calculus II review | <!-- stars:PlutoKeating/calculus_II -->⭐ **0**<!-- /stars --> | TypeScript |
 | [Linear Algebra · 线性代数](https://linearalgebra.milanolibrary.plutokeating.beer) | 从化简一张数表学起，一路走到行列式、方程组和特征值，配逐步动画与演算器<br>Start by reducing one table of numbers, then reach determinants, systems and eigenvalues, with step-by-step animations | — | JavaScript |
 | [Probability & Statistics · 概率论与数理统计](https://probability.milanolibrary.plutokeating.beer) | 跟着图把题意写成算式：随机事件、分布、期望方差到参数估计<br>Turn each question into a formula with a picture: events, distributions, variance and estimation | — | JavaScript |
 | [Discrete Maths · 离散数学](https://discretemath.milanolibrary.plutokeating.beer) | 从真实英文考卷出发的离散数学学习站：逻辑、关系、计数与图论，附期末冲刺 · [源码](https://github.com/PlutoKeating/discreteMaths)<br>Discrete maths built from real exam papers: logic, relations, counting and graphs, with a final sprint | <!-- stars:PlutoKeating/discreteMaths -->⭐ **0**<!-- /stars --> | JavaScript |

@@ -271,7 +271,7 @@ const Cut = ({
 const COURSES = [
   { name: "plusOne", sub: "AI 应用开发路线图" },
   { name: "Insight", sub: "文献解读 Wiki" },
-  { name: "Calculus II", sub: "高数交互备考" },
+  { name: "Calculus", sub: "高数交互备考" },
   { name: "Computer Network", sub: "计网速览与测验" },
 ];
 const GRID0 = 14;
