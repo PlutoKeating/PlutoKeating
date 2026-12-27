@@ -28,6 +28,13 @@ lab, _ = ndi.label(dark); real = ndi.binary_fill_holes(lab == lab[int(W * .78), 
 v, u = np.mgrid[0:W, 0:W] * 1024 / W
 t = np.clip(((u - 783) * 23 + (v - 608) * -50) / (23 ** 2 + 50 ** 2), 0, 1)
 real |= np.hypot(u - 783 - 23 * t, v - 608 + 50 * t) < 10.5 - 2.5 * t
+# The low sun made the hand as large as the head: shrink it toward the wrist, easing in along the forearm.
+wrist, along = np.array([742., 672.]), np.array([.78, -.62])
+d = (u - wrist[0]) * along[0] + (v - wrist[1]) * along[1]
+ease = np.clip((d + 45) / 75, 0, 1); scale = 1 - .34 * ease * ease * (3 - 2 * ease)
+near = (u > 700) & (v > 535) & (v < 800)
+moved = ndi.map_coordinates(real.astype(float), [(wrist[1] + (v - wrist[1]) / scale) * W / 1024, (wrist[0] + (u - wrist[0]) / scale) * W / 1024], order=1)
+real = np.where(near, moved > .5, real)
 real = np.asarray(Image.fromarray((real * 255).astype('uint8')).resize((H, H), 3)) / 255.
 shape = np.zeros((H, W)); x = (W - H) // 2; shape[:, x:x + H] = real
 shape = np.clip((ndi.gaussian_filter(shape, 3.2) + smooth(1.1) * .07 - .5) * 3.2 + .5, 0, 1)
