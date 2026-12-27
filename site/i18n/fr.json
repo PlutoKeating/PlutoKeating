@@ -98,7 +98,7 @@
     "learning": [
       "Apprentissage",
       "Apprendre",
-      "La pile de livres près de la fenêtre, écrits en apprenant."
+      "Quatre piles de livres près de la fenêtre, écrits en apprenant."
     ],
     "hardware": [
       "Matériel et portages",
@@ -110,6 +110,21 @@
       "Collabs",
       "Un coup de main par-dessus la clôture. Ces projets sont à leurs auteurs ; je précise ma part."
     ]
+  },
+  "slogans": {
+    "SayIt": "Parlez en vrac, relisez au clair.",
+    "JellIt": "Pas urgent. Pas oublié.",
+    "HailIt": "Votre agent travaille. Vous vivez.",
+    "GleanIt": "Moins d’explications, plus de continuité."
+  },
+  "groups": {
+    "Build with AI": "Créer avec l’IA",
+    "Everyday Life": "Vie quotidienne",
+    "Games": "Jeux",
+    "Maths & Physics": "Maths et physique",
+    "Computer Science": "Informatique",
+    "Writing on AI & Agents": "Écrits sur l’IA et les agents",
+    "Economics, Law & Theory": "Économie, droit et théorie"
   },
   "projects": {
     "UltraCode": "Une couche d'ingénierie par objectifs pour OpenCode V2 : énoncez le but une fois, UltraBuild et UltraPlan clarifient, développent et vérifient dans un vrai navigateur",
@@ -134,9 +149,6 @@
     "autoTmux": "Démarre tmux automatiquement à l'ouverture du shell",
     "plusOne": "Un parcours pratique pour apprendre à développer des applications d'IA en partant de zéro",
     "Insight": "Lectures d'articles de recherche en plusieurs chapitres, avec commentaires critiques et conseils pratiques",
-    "calculusii": "Révisions interactives d'analyse, deuxième semestre",
-    "deeplearning": "Préparation interactive aux examens d'apprentissage profond et de vision par ordinateur",
-    "computernetwork": "L'essentiel des réseaux informatiques, avec des quiz interactifs",
     "Discrete Maths": "Les mathématiques discrètes à partir de vrais sujets d'examen : logique, relations, dénombrement et graphes, avec un sprint final",
     "Python Final": "22 fiches et un test de dix questions sans documents : l'examen de Python en deux heures",
     "SO-ARM": "Tendez la main et les bras robotisés se tournent pour la suivre : console web et guide d'installation d'une démo à deux bras",
@@ -144,6 +156,18 @@
     "Project.MiPad2Xubuntu": "Outils et guide pour installer Xubuntu 24.04 sur la Mi Pad 2",
     "Project.GT": "Portage de Debian armhf pour le Samsung GT-I9082i",
     "mimocode-telegram-bot": "Pilotez l'agent de code MiMoCode depuis Telegram ; mon réglage du niveau de détail, l'indicateur de saisie et l'explorateur de dossiers sont intégrés au projet",
-    "dsh-plugin-radar": "Un radar open source des plugins DeepSeek Harness ; j'y ai ajouté la fiche dsh-lark-bot, que je tiens à jour"
+    "Calculus II": "Révisions interactives d'analyse, deuxième semestre",
+    "Deep Learning": "Préparation interactive aux examens d'apprentissage profond et de vision par ordinateur",
+    "Computer Networks": "L'essentiel des réseaux informatiques, avec des quiz interactifs",
+    "Calculus": "L’analyse depuis zéro en 59 courtes leçons : l’idée, la méthode, puis un vrai sujet d’examen",
+    "Linear Algebra": "On commence par réduire un tableau de nombres, puis viennent déterminants, systèmes et valeurs propres, avec des animations pas à pas",
+    "Probability & Statistics": "Traduire chaque énoncé en formule à l’aide d’un dessin : événements, lois, variance et estimation",
+    "College Physics": "Deux volumes de révision, de la force entre deux charges à la relativité et à la physique quantique",
+    "Computer Organization": "Construire un additionneur à partir d’un seul bit, puis suivre une instruction RISC-V dans le processeur",
+    "Operating Systems": "Six chapitres de points clés, des solutions dessinées à la main, des simulateurs pas à pas et un examen blanc",
+    "Economic Law": "Qui a fait quoi à qui, et quelle règle s’applique : le droit par des cas de travail et de contrat",
+    "CPA Tax Law": "Plus de 700 exercices de droit fiscal classés par chapitre, chacun avec sa réponse et son explication",
+    "Intermediate Accounting II": "Plus de 200 exercices, des immobilisations et immeubles de placement aux dettes et capitaux propres",
+    "Principles of Marxism": "18 courtes leçons pour repérer l’indice dans un texte, choisir le principe et rédiger une réponse complète"
   }
 }

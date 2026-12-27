@@ -57,10 +57,18 @@ for (const [index, section] of sections.entries()) {
   const start = readme.indexOf(section.marker);
   const end = readme.indexOf(sections[index + 1]?.marker ?? '## 📊');
   if (start < 0 || end < start) throw new Error(`Missing README section: ${section.marker}`);
-  section.projects = parseRows(readme.slice(start, end), section);
+  // "### 中文 · English" headings split a room into groups, shown in README order.
+  const [head, ...groups] = readme.slice(start, end).split(/^### /m);
+  section.groups = groups.map((block) => {
+    const [zh, en] = block.split('\n', 1)[0].split(' · ');
+    return { copy: { zh, en }, key: en, projects: parseRows(block, section) };
+  });
+  section.projects = groups.length ? section.groups.flatMap(({ projects }) => projects) : parseRows(head, section);
   if (!section.projects.length) throw new Error(`No projects found in ${section.marker}`);
 }
 const allProjects = sections.flatMap((section) => section.projects);
+const allGroups = sections.flatMap((section) => section.groups);
+const products = ['SayIt', 'JellIt', 'HailIt', 'GleanIt'];
 
 // Every page must be complete in its own language, so a gap fails the build.
 const reference = locales[0];
@@ -69,6 +77,8 @@ for (const locale of locales) {
     ...Object.keys(reference.ui).filter((key) => !locale.ui[key]).map((key) => `ui.${key}`),
     ...sections.filter(({ id }) => locale.sections[id]?.length !== 3).map(({ id }) => `sections.${id}`),
     ...allProjects.filter(({ key, copy }) => !copy[locale.code] && !locale.projects?.[key]).map(({ key }) => `projects.${key}`),
+    ...allGroups.filter(({ key, copy }) => !copy[locale.code] && !locale.groups?.[key]).map(({ key }) => `groups.${key}`),
+    ...products.filter((key) => !locale.slogans?.[key]).map((key) => `slogans.${key}`),
   ];
   const stale = Object.keys(locale.projects ?? {}).filter((key) => !allProjects.some((project) => project.key === key));
   if (missing.length || stale.length) throw new Error(`site/i18n/${locale.code}.json: missing [${missing.join(', ')}] stale [${stale.join(', ')}]`);
@@ -79,16 +89,16 @@ const pagePath = (locale) => (locale === reference ? '/' : `/${locale.code}/`);
 const shotLanguage = (locale) => (locale.code === 'zh' ? 'zh' : 'en');
 
 // Each project is one <article class="project-card">; the rooms differ in how they show it.
-function parts(project, locale) {
+function parts(project, locale, heading = 'h3') {
   const { ui, code } = locale;
-  const name = code === 'zh' ? project.name : project.key;
+  const name = code !== 'zh' ? project.key : project.section === 'learning' ? project.name.split(' · ').at(-1) : project.name;
   const description = project.copy[code] ?? locale.projects[project.key];
   const status = inDevelopment.has(project.key)
     ? `<span class="project-status is-dev">${escapeHtml(ui.dev)}</span>`
     : project.stars ? `<span class="project-status"><span aria-hidden="true">★</span> <span class="visually-hidden">${escapeHtml(ui.stars)}</span>${project.stars}</span>` : '';
   return {
     open: (className, style = '') => `<article class="project-card ${className}"${style && ` style="${style}"`} data-search="${escapeHtml(`${project.name} ${description} ${project.tech}`.toLowerCase())}">`,
-    title: `<h3 class="project-name"><a class="project-title" href="${safeUrl(project.url)}" target="_blank" rel="noopener noreferrer"><bdi>${escapeHtml(name)}</bdi></a></h3>`,
+    title: `<${heading} class="project-name"><a class="project-title" href="${safeUrl(project.url)}" target="_blank" rel="noopener noreferrer"><bdi>${escapeHtml(name)}</bdi></a></${heading}>`,
     text: `<p class="project-text">${escapeHtml(description)}</p>`,
     foot: `<p class="project-foot"><span class="project-tech" dir="ltr">${project.tech.split(' / ').map(escapeHtml).join(' · ')}</span>${status}${project.sourceUrl && project.sourceUrl !== project.url
       ? `<a class="project-source" href="${safeUrl(project.sourceUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(ui.sourceAria.replace('{name}', project.key))}">${escapeHtml(ui.source)}</a>` : ''}</p>`,
@@ -108,19 +118,22 @@ const frames = {
   earthOnline: 'oak', WordToFlush: 'green', Up2Down: 'blue', Cyberpsychosis: 'walnut',
 };
 
-const rooms = {
-  experience: (projects, locale) => `<div class="wall wall-sea"><div class="gallery">${projects.map((project) => {
-    const part = parts(project, locale);
-    return `${part.open(`hung hung-${project.key.toLowerCase()}`)}<div class="frame is-${frames[project.key]}"><div class="mat">${image(`ui-${project.key.toLowerCase()}-${shotLanguage(locale)}`, part.alt)}</div></div><div class="placard">${body(part)}</div></article>`;
-  }).join('\n')}</div></div>`,
+const groupTitle = (group, locale) => `<h3 class="group-title">${escapeHtml(group.copy[locale.code] ?? locale.groups[group.key])}</h3>`;
 
-  family: ([wave, ...products], locale) => {
+const rooms = {
+  experience: (_projects, locale, groups) => `<div class="wall wall-sea">${groups.map((group) => `<div class="project-group">${groupTitle(group, locale)}<div class="gallery">${group.projects.map((project) => {
+    const part = parts(project, locale, 'h4');
+    return `${part.open(`hung hung-${project.key.toLowerCase()}`)}<div class="frame is-${frames[project.key]}"><div class="mat">${image(`ui-${project.key.toLowerCase()}-${shotLanguage(locale)}`, part.alt)}</div></div><div class="placard">${body(part)}</div></article>`;
+  }).join('\n')}</div></div>`).join('\n')}</div>`,
+
+  // Each product keeps the closing card of its own site: emblem, wordmark, colours, slogan.
+  family: ([wave, ...matrix], locale) => {
     const sea = parts(wave, locale);
     return `${sea.open('sea')}${image('sea', '', 'painting')}<div class="sea-text">${body(sea)}</div></article>
-<div class="chambers">${products.map((project) => {
+<div class="products">${matrix.map((project) => {
   const part = parts(project, locale); const id = project.key.toLowerCase();
   const picture = image(`${id}-${shotLanguage(locale)}`, part.alt);
-  return `${part.open(`chamber is-${id}`)}<div class="chamber-text">${body(part)}</div>${id === 'gleanit' ? `<div class="chamber-picture frame is-oak"><div class="mat">${picture}</div></div>` : `<div class="chamber-picture is-hand">${picture}</div>`}</article>`;
+  return `${part.open(`product is-${id}`)}<div class="product-card"><div class="product-text"><h3 class="wordmark"><a class="project-title" href="${safeUrl(project.url)}" target="_blank" rel="noopener noreferrer"><img src="/art/brand/${id}-icon.svg" alt="" width="64" height="64"><bdi><span>${project.key.slice(0, -2)}</span>It</bdi></a></h3><p class="product-slogan">${escapeHtml(locale.slogans[project.key])}</p>${part.text}${part.foot}</div><img class="product-emblem" src="/art/brand/${id}.svg" alt="" width="1024" height="1024" loading="lazy"></div>${id === 'gleanit' ? `<div class="product-picture frame is-oak"><div class="mat">${picture}</div></div>` : `<div class="product-picture is-hand">${picture}</div>`}</article>`;
 }).join('\n')}</div>`;
   },
 
@@ -129,10 +142,10 @@ const rooms = {
     return `${part.open('drawer')}<div class="drawer-label">${body(part)}</div><span class="drawer-pull" aria-hidden="true"></span></article>`;
   }).join('\n')}</div>`,
 
-  learning: (projects, locale) => `<div class="books">${projects.map((project) => {
-    const part = parts(project, locale);
-    return `${part.open('book')}${part.title}${part.text}${part.foot}</article>`;
-  }).join('\n')}</div>`,
+  learning: (_projects, locale, groups) => `<div class="shelves">${groups.map((group) => `<div class="project-group pile">${groupTitle(group, locale)}${group.projects.map((project) => {
+    const part = parts(project, locale, 'h4');
+    return `${part.open('book')}${body(part)}</article>`;
+  }).join('\n')}</div>`).join('\n')}</div>`,
 
   hardware: (projects, locale) => `<div class="sheet">${projects.map((project) => { const part = parts(project, locale); return `${part.open('entry')}${body(part)}</article>`; }).join('\n')}</div>`,
   contributions: (projects, locale) => `<div class="entries">${projects.map((project) => { const part = parts(project, locale); return `${part.open('entry')}${body(part)}</article>`; }).join('\n')}</div>`,
@@ -140,14 +153,14 @@ const rooms = {
 const paintings = { experience: 'parlour', tools: 'workshop', learning: 'study', hardware: 'shed', contributions: 'fence' };
 
 function projectSections(locale) {
-  return sections.map(({ id, projects }) => {
+  return sections.map(({ id, projects, groups }) => {
     const [title, , note] = locale.sections[id];
     const picture = paintings[id] && image(paintings[id], '', 'painting room-painting');
     const painting = id === 'hardware' ? `<div class="frame is-walnut room-picture"><div class="mat">${picture}</div></div>` : picture ?? '';
     return `<section class="room room-${id} project-section" id="${id}" aria-labelledby="heading-${id}">
   <div class="room-head"><h2 class="room-title" id="heading-${id}">${escapeHtml(title)}</h2><p class="room-note">${escapeHtml(note)}</p></div>
   ${painting}
-  ${rooms[id](projects, locale)}
+  ${rooms[id](projects, locale, groups)}
 </section>`;
   }).join('\n');
 }

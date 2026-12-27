@@ -35,7 +35,7 @@ PlutoKeating 的 GitHub 主页仓库：根目录 `README.md` 是主页正文，`
 ## 本地硬约束
 
 - README 里的星数由 `scripts/update-stars.mjs` 回填，改 README 时保留 `<!-- stars:owner/repo -->` 与 `<!-- /stars -->` 成对标记。
-- 增删 README 项目时，同步 `site/i18n/` 下 `ar`、`fr`、`ru`、`es` 四个文件的 `projects`，缺译会让构建失败。
+- 增删 README 项目时，同步 `site/i18n/` 下 `ar`、`fr`、`ru`、`es` 四个文件的 `projects`，缺译会让构建失败。README 里的 `### 中文 · English` 是栏目内的分组，译文在同一批文件的 `groups`。
 - 增加「即刻体验」项目时，在 `site/art/` 放中英文界面截图，并在 `scripts/build-site.mjs` 的 `frames` 登记画框颜色。
 - 改标题或房间短句后，重跑 `scripts/art/subset-font.py`，标题字体只含用到的字。
 

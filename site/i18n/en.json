@@ -98,7 +98,7 @@
     "learning": [
       "Learning",
       "Learning",
-      "The pile of books by the window, written while learning."
+      "Four piles of books by the window, written while learning."
     ],
     "hardware": [
       "Hardware & system ports",
@@ -110,5 +110,11 @@
       "Collabs",
       "A hand across the fence. These belong to their authors; I say what I did."
     ]
+  },
+  "slogans": {
+    "SayIt": "Ramble in. Clear notes out.",
+    "JellIt": "Not urgent. Not forgotten.",
+    "HailIt": "Your agent works. You live.",
+    "GleanIt": "Less explaining. More continuity."
   }
 }

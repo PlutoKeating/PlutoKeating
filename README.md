@@ -44,13 +44,25 @@
 > 直接打开产品前端。
 > Open a product directly.
 
+### 和 AI 一起做产品 · Build with AI
+
 | 项目 Project | 简介 About | ⭐ | 技术 Stack |
 | :--- | :--- | :---: | :--- |
 | [UltraCode](https://ultracode.plutokeating.beer) | 基于官方 OpenCode V2 的目标工程层：用一句话说清目标，UltraBuild / UltraPlan 双角色自动澄清、实现、开真实浏览器验收；终端、桌面、网页、手机共享同一进度 · [源码](https://github.com/PlutoKeating/Project.UltraCode)<br>A goal-engineering layer on official OpenCode V2: state the goal once, and UltraBuild / UltraPlan clarify, implement and verify in a real browser | <!-- stars:PlutoKeating/Project.UltraCode -->⭐ **0**<!-- /stars --> | Goal Engineering / OpenCode V2 / TUI/Desktop/Mobile |
 | [Jobs](https://jobs.plutokeating.beer) | 把产品放进一座住着 200 位 AI 居民的小镇，在真实用户到来之前，先看谁会注意到、谁会用、谁会留下 · [源码](https://github.com/PlutoKeating/Project.Jobs)<br>Launch your product into a town of 200 AI residents and see who notices it, who tries it and who stays, before real users do | <!-- stars:PlutoKeating/Project.Jobs -->⭐ **0**<!-- /stars --> | TypeScript / C# |
+
+### 生活与记录 · Everyday Life
+
+| 项目 Project | 简介 About | ⭐ | 技术 Stack |
+| :--- | :--- | :---: | :--- |
 | [GoGoGo · 走不走](https://gogogo.plutokeating.beer) | 根据位置、场景与偏好生成可执行的出行计划；源码暂未公开<br>An AI outing planner with a public Web experience | — | TypeScript / Vue |
 | [BeenHere · 来过](https://beenhere.plutokeating.beer) | 保存普通人的真实采访，让记录可以认领、修订与撤回 · [源码](https://github.com/PlutoKeating/Project.BeenHere)<br>A public archive of everyday conversations | <!-- stars:PlutoKeating/Project.BeenHere -->⭐ **0**<!-- /stars --> | TypeScript |
 | [earthOnline · 地球 Online](https://earthonline.cool) | 把文字、图片、录音或视频里的经历，变成一张人生成就卡和分享海报；开发中，源码暂未公开<br>Turn a moment from your life, told in text, photos, audio or video, into an achievement card and a shareable poster; in development | — | TypeScript / React / Taro |
+
+### 游戏 · Games
+
+| 项目 Project | 简介 About | ⭐ | 技术 Stack |
+| :--- | :--- | :---: | :--- |
 | [WordToFlush](https://wtf.plutokeating.beer) | AI 语义猜词网页游戏：单人练习、房号联机或随机匹配，猜得越近热度越高 · [源码](https://github.com/PlutoKeating/Project.WordToFlush)<br>A semantic word-guessing web game — solo, private rooms or random matchmaking | <!-- stars:PlutoKeating/Project.WordToFlush -->⭐ **2**<!-- /stars --> | TypeScript / Vue |
 | [Up2Down · 抽象](https://up2down.plutokeating.beer) | 多人绘画赛跑派对游戏：分部位接力画出专属小马，腿长比例直接决定奔跑速度，输入房号即可联机竞速 · [源码](https://github.com/Hfy1313113/Up2Down)<br>A multiplayer draw-your-own-steed racing game where leg proportions decide the speed | <!-- stars:Hfy1313113/Up2Down -->⭐ **1**<!-- /stars --> | TypeScript / React / Three.js |
 | [Cyberpsychosis](https://cyberpsychosis.plutokeating.beer) | 涌现式游戏的引擎中间件：定义少量规则，让化学、物理与社会模拟自己长出故事，可在网页沙盒里直接试 · [源码](https://github.com/PlutoKeating/Project.Cyberpsychosis)<br>Engine middleware for emergent games: define a few rules and let chemistry, physics and social simulation grow the story, with a live web sandbox | <!-- stars:PlutoKeating/Project.Cyberpsychosis -->⭐ **0**<!-- /stars --> | TypeScript |
@@ -88,15 +100,42 @@
 > 点击项目进入学习站。每个站点都可以直接打开。
 > Every learning site opens directly in the browser.
 
+### 数学与物理 · Maths & Physics
+
+| 项目 Project | 简介 About | ⭐ | 技术 Stack |
+| :--- | :--- | :---: | :--- |
+| [Calculus · 微积分](https://calculus.milanolibrary.plutokeating.beer) | 从零开始的微积分，上下两册 59 讲：先讲要用的知识，再给步骤，最后走一遍考题<br>Calculus from zero in 59 short lessons: the idea, the steps, then a real exam question | — | JavaScript |
+| [Calculus II · 微积分 II](https://calculusii.milanolibrary.plutokeating.beer) | 高等数学（二）交互式备考资料 · [源码](https://github.com/PlutoKeating/calculus_II)<br>Interactive Calculus II review | <!-- stars:PlutoKeating/calculus_II -->⭐ **0**<!-- /stars --> | TypeScript |
+| [Linear Algebra · 线性代数](https://linearalgebra.milanolibrary.plutokeating.beer) | 从化简一张数表学起，一路走到行列式、方程组和特征值，配逐步动画与演算器<br>Start by reducing one table of numbers, then reach determinants, systems and eigenvalues, with step-by-step animations | — | JavaScript |
+| [Probability & Statistics · 概率论与数理统计](https://probability.milanolibrary.plutokeating.beer) | 跟着图把题意写成算式：随机事件、分布、期望方差到参数估计<br>Turn each question into a formula with a picture: events, distributions, variance and estimation | — | JavaScript |
+| [Discrete Maths · 离散数学](https://discretemath.milanolibrary.plutokeating.beer) | 从真实英文考卷出发的离散数学学习站：逻辑、关系、计数与图论，附期末冲刺 · [源码](https://github.com/PlutoKeating/discreteMaths)<br>Discrete maths built from real exam papers: logic, relations, counting and graphs, with a final sprint | <!-- stars:PlutoKeating/discreteMaths -->⭐ **0**<!-- /stars --> | JavaScript |
+| [College Physics · 大学物理](https://collegephysics.milanolibrary.plutokeating.beer) | 上下两册的期末复习，从两个电荷之间的力讲到相对论与量子物理<br>Two volumes of exam review, from the force between two charges to relativity and quantum physics | — | JavaScript |
+
+### 计算机 · Computer Science
+
+| 项目 Project | 简介 About | ⭐ | 技术 Stack |
+| :--- | :--- | :---: | :--- |
+| [Computer Organization · 计算机组成原理](https://csbasic.milanolibrary.plutokeating.beer) | 从一个比特开始搭出加法器，再看一条 RISC-V 指令怎样穿过处理器<br>Build an adder from a single bit, then follow a RISC-V instruction through the processor | — | JavaScript |
+| [Operating Systems · 操作系统](https://os.milanolibrary.plutokeating.beer) | 六章考点、手绘解题图与逐步演算器，最后闭卷模拟一遍<br>Six chapters of key topics, hand-drawn solutions, step-by-step simulators and a closed-book mock exam | — | JavaScript |
+| [Computer Networks · 计算机网络](https://computernetwork.milanolibrary.plutokeating.beer) | 计算机网络知识速览与交互式测验 · [源码](https://github.com/PlutoKeating/computerNetwork)<br>Computer networking review and quizzes | <!-- stars:PlutoKeating/computerNetwork -->⭐ **0**<!-- /stars --> | Python / TypeScript |
+| [Python Final · Python 期末冲刺](https://python.milanolibrary.plutokeating.beer) | 22 张考点卡加十题闭卷自测，两小时过一遍 Python 期末重点 · [源码](https://github.com/PlutoKeating/python-final)<br>22 topic cards and a ten-question closed-book test: the Python final in two hours | <!-- stars:PlutoKeating/python-final -->⭐ **0**<!-- /stars --> | JavaScript |
+| [Deep Learning · 深度学习](https://deeplearning.milanolibrary.plutokeating.beer) | 深度学习与计算机视觉交互式备考网站 · [源码](https://github.com/PlutoKeating/deepLearning)<br>Deep learning and computer vision exam prep | <!-- stars:PlutoKeating/deepLearning -->⭐ **0**<!-- /stars --> | HTML |
+
+### AI 与 agent 著作 · Writing on AI & Agents
+
 | 项目 Project | 简介 About | ⭐ | 技术 Stack |
 | :--- | :--- | :---: | :--- |
 | [plusOne](https://plusone.plutokeating.beer) | 从零开始学习 AI 应用开发的成长路线图 · [源码](https://github.com/PlutoKeating/Project.plusOne)<br>A practical path into AI application development | <!-- stars:PlutoKeating/Project.plusOne -->⭐ **1**<!-- /stars --> | Markdown |
 | [Insight](https://insight.milanolibrary.plutokeating.beer) | 多章节文献解读、批判性评述与实践指导 · [源码](https://github.com/PlutoKeating/Project.Insight)<br>A bilingual research commentary wiki | <!-- stars:PlutoKeating/Project.Insight -->⭐ **0**<!-- /stars --> | HTML |
-| [calculusii](https://calculusii.milanolibrary.plutokeating.beer) | 高等数学（二）交互式备考资料 · [源码](https://github.com/PlutoKeating/calculus_II)<br>Interactive Calculus II review | <!-- stars:PlutoKeating/calculus_II -->⭐ **0**<!-- /stars --> | TypeScript |
-| [deeplearning](https://deeplearning.milanolibrary.plutokeating.beer) | 深度学习与计算机视觉交互式备考网站 · [源码](https://github.com/PlutoKeating/deepLearning)<br>Deep learning and computer vision exam prep | <!-- stars:PlutoKeating/deepLearning -->⭐ **0**<!-- /stars --> | HTML |
-| [computernetwork](https://computernetwork.milanolibrary.plutokeating.beer) | 计算机网络知识速览与交互式测验 · [源码](https://github.com/PlutoKeating/computerNetwork)<br>Computer networking review and quizzes | <!-- stars:PlutoKeating/computerNetwork -->⭐ **0**<!-- /stars --> | Python / TypeScript |
-| [Discrete Maths · 离散数学](https://discretemath.milanolibrary.plutokeating.beer) | 从真实英文考卷出发的离散数学学习站：逻辑、关系、计数与图论，附期末冲刺 · [源码](https://github.com/PlutoKeating/discreteMaths)<br>Discrete maths built from real exam papers: logic, relations, counting and graphs, with a final sprint | <!-- stars:PlutoKeating/discreteMaths -->⭐ **0**<!-- /stars --> | JavaScript |
-| [Python Final · Python 期末冲刺](https://python.milanolibrary.plutokeating.beer) | 22 张考点卡加十题闭卷自测，两小时过一遍 Python 期末重点 · [源码](https://github.com/PlutoKeating/python-final)<br>22 topic cards and a ten-question closed-book test: the Python final in two hours | <!-- stars:PlutoKeating/python-final -->⭐ **0**<!-- /stars --> | JavaScript |
+
+### 经济、法律与思政 · Economics, Law & Theory
+
+| 项目 Project | 简介 About | ⭐ | 技术 Stack |
+| :--- | :--- | :---: | :--- |
+| [Economic Law · 经济法](https://economiclaw.milanolibrary.plutokeating.beer) | 先分清谁和谁发生了什么，再判断适用哪条规则，重点是劳动与合同案例<br>Work out who did what to whom, then which rule applies, through labour and contract cases | — | JavaScript |
+| [CPA Tax Law · CPA 税法](https://cpatax.milanolibrary.plutokeating.beer) | 七百多道税法习题，按章节和题组整理，逐题看答案与解析<br>More than 700 tax law exercises sorted by chapter, each with its answer and explanation | — | JavaScript |
+| [Intermediate Accounting II · 中级财务会计 II](https://accounting.milanolibrary.plutokeating.beer) | 两百多道习题，从固定资产、投资性房地产做到负债与所有者权益<br>More than 200 exercises, from fixed assets and investment property to liabilities and equity | — | JavaScript |
+| [Principles of Marxism · 马克思主义基本原理](https://marxism.milanolibrary.plutokeating.beer) | 18 节短课，从材料里找线索，选对原理，再写成一段完整的答案<br>18 short lessons on finding the clue in a text, choosing the principle and writing a full answer | — | JavaScript |
 
 ## 🔧 硬件与系统移植 · Hardware & System Ports
 
@@ -118,7 +157,6 @@
 | 项目 Project | 说明与贡献 About & Contribution | ⭐ |
 | :--- | :--- | :---: |
 | [mimocode-telegram-bot](https://github.com/morandot/mimocode-telegram-bot) | 用 Telegram 控制 MiMoCode 编程代理；我贡献了消息详略控制、输入状态提示与目录浏览，已合并进上游 · [源码](https://github.com/morandot/mimocode-telegram-bot)<br>Control a MiMoCode coding agent from Telegram; my message verbosity control, typing indicators and folder browser are merged upstream | <!-- stars:morandot/mimocode-telegram-bot -->⭐ **4**<!-- /stars --> |
-| [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) | DeepSeek Harness 插件的开源生态雷达；我登记并持续更新了其中的 dsh-lark-bot 条目 · [源码](https://github.com/AdamPlatin123/dsh-plugin-radar)<br>An open-source radar for DeepSeek Harness plugins; I added and maintain its dsh-lark-bot entry | <!-- stars:AdamPlatin123/dsh-plugin-radar -->⭐ **1506**<!-- /stars --> |
 
 ## 📊 统计 · Stats
 

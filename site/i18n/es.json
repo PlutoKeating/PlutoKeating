@@ -98,7 +98,7 @@
     "learning": [
       "Aprendizaje",
       "Aprender",
-      "La pila de libros junto a la ventana, escritos mientras aprendía."
+      "Cuatro pilas de libros junto a la ventana, escritos mientras aprendía."
     ],
     "hardware": [
       "Hardware y adaptaciones",
@@ -110,6 +110,21 @@
       "Colabs",
       "Una mano por encima de la valla. Son proyectos de sus autores; aquí digo qué aporté."
     ]
+  },
+  "slogans": {
+    "SayIt": "Entra el murmullo, salen notas claras.",
+    "JellIt": "No es urgente. Tampoco se olvida.",
+    "HailIt": "Tu agente trabaja. Tú vives.",
+    "GleanIt": "Menos explicaciones, más continuidad."
+  },
+  "groups": {
+    "Build with AI": "Crear con IA",
+    "Everyday Life": "Vida cotidiana",
+    "Games": "Juegos",
+    "Maths & Physics": "Matemáticas y física",
+    "Computer Science": "Informática",
+    "Writing on AI & Agents": "Textos sobre IA y agentes",
+    "Economics, Law & Theory": "Economía, derecho y teoría"
   },
   "projects": {
     "UltraCode": "Una capa de ingeniería por objetivos sobre OpenCode V2: di la meta una vez y UltraBuild y UltraPlan aclaran, implementan y verifican en un navegador real",
@@ -134,9 +149,6 @@
     "autoTmux": "Inicia tmux automáticamente al entrar en el shell",
     "plusOne": "Una ruta práctica para aprender a desarrollar aplicaciones de IA desde cero",
     "Insight": "Lecturas de artículos científicos en varios capítulos, con comentario crítico y guía práctica",
-    "calculusii": "Repaso interactivo de Cálculo II",
-    "deeplearning": "Preparación interactiva para exámenes de aprendizaje profundo y visión por computador",
-    "computernetwork": "Lo esencial de las redes de computadores, con cuestionarios interactivos",
     "Discrete Maths": "Matemática discreta a partir de exámenes reales: lógica, relaciones, conteo y grafos, con un repaso final",
     "Python Final": "22 fichas y una prueba de diez preguntas sin apuntes: el examen final de Python en dos horas",
     "SO-ARM": "Extiende la mano y los brazos robóticos giran para seguirla: consola web y guía de montaje de una demo de dos brazos",
@@ -144,6 +156,18 @@
     "Project.MiPad2Xubuntu": "Herramientas y guía para llevar Xubuntu 24.04 a la Mi Pad 2",
     "Project.GT": "Adaptación de Debian armhf para el Samsung GT-I9082i",
     "mimocode-telegram-bot": "Controla el agente de programación MiMoCode desde Telegram; mi control del nivel de detalle, el indicador de escritura y el explorador de carpetas ya están integrados",
-    "dsh-plugin-radar": "Un radar de código abierto de plugins para DeepSeek Harness; añadí y mantengo la ficha de dsh-lark-bot"
+    "Calculus II": "Repaso interactivo de Cálculo II",
+    "Deep Learning": "Preparación interactiva para exámenes de aprendizaje profundo y visión por computador",
+    "Computer Networks": "Lo esencial de las redes de computadores, con cuestionarios interactivos",
+    "Calculus": "Cálculo desde cero en 59 lecciones breves: la idea, los pasos y una pregunta de examen real",
+    "Linear Algebra": "Empieza por reducir una tabla de números y llega a determinantes, sistemas y valores propios, con animaciones paso a paso",
+    "Probability & Statistics": "Convierte cada enunciado en una fórmula con un dibujo: sucesos, distribuciones, varianza y estimación",
+    "College Physics": "Dos volúmenes de repaso, de la fuerza entre dos cargas a la relatividad y la física cuántica",
+    "Computer Organization": "Construye un sumador a partir de un solo bit y sigue una instrucción RISC-V por el procesador",
+    "Operating Systems": "Seis capítulos de temas clave, soluciones dibujadas a mano, simuladores paso a paso y un examen de prueba",
+    "Economic Law": "Aclara quién hizo qué a quién y qué norma se aplica, con casos laborales y de contratos",
+    "CPA Tax Law": "Más de 700 ejercicios de derecho fiscal por capítulos, cada uno con su respuesta y explicación",
+    "Intermediate Accounting II": "Más de 200 ejercicios, del inmovilizado y los inmuebles de inversión a los pasivos y el patrimonio",
+    "Principles of Marxism": "18 lecciones breves para hallar la pista en el texto, elegir el principio y redactar una respuesta completa"
   }
 }

@@ -15,7 +15,7 @@ document.addEventListener('keydown', (event) => {
 
 const search = document.querySelector('#project-search');
 const cards = [...document.querySelectorAll('.project-card')];
-const sections = [...document.querySelectorAll('.project-section')];
+const sections = [...document.querySelectorAll('.project-section, .project-group')];
 const count = document.querySelector('#result-count');
 const empty = document.querySelector('#empty-state');
 

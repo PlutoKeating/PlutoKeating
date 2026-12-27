@@ -5,7 +5,7 @@
 
 html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
 body { margin: 0; overflow-x: clip; color: var(--ink); font: 400 17px/1.7 var(--text); -webkit-font-smoothing: antialiased; }
-:lang(zh) :is(h1, .room-title, .room-note, .project-name) { word-break: keep-all; overflow-wrap: anywhere; }
+:lang(zh) :is(h1, .room-title, .room-note, .group-title, .project-name, .product-slogan) { word-break: keep-all; overflow-wrap: anywhere; }
 .project-text { text-wrap: pretty; }
 [hidden] { display: none !important; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -49,12 +49,14 @@ h1, .room-title { font-family: var(--display); font-weight: 500; text-wrap: bala
 .room-experience { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); align-items: center; gap: 0 2rem; padding-block: 0; }
 .room-experience .room-painting { margin-block-end: -3.5rem; }
 .wall { grid-column: 1 / -1; margin-inline: calc(var(--gutter) * -1); padding: clamp(6rem, 10vw, 9rem) var(--gutter) var(--room); }
+.wall .project-group + .project-group { margin-top: clamp(5rem, 8vw, 8rem); }
+.group-title { margin: 0; font: 500 clamp(1.6rem, 2.4vw, 2.1rem)/1.3 var(--display); }
+.wall .group-title { margin-bottom: 2.2rem; }
 .gallery { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(3rem, 5vw, 5rem) clamp(1.6rem, 3.4vw, 3.6rem); align-items: start; }
 .placard { width: min(100%, 25rem); margin: 1.5rem auto 0; padding: 1.1rem 1.3rem 1rem; }
-.hung-ultracode { grid-column: 1 / 8; } .hung-jobs { grid-column: 8 / 13; margin-top: 5rem; }
-.hung-gogogo { grid-column: 1 / 5; } .hung-beenhere { grid-column: 5 / 10; margin-top: 4rem; } .hung-wordtoflush { grid-column: 10 / 13; }
-.hung-earthonline { grid-column: 5 / 13; grid-row: 3; } .hung-up2down { grid-column: 1 / 5; grid-row: 3; margin-top: 4rem; }
-.hung-cyberpsychosis { grid-column: 3 / 11; }
+.hung-ultracode { grid-column: 1 / 8; } .hung-jobs { grid-column: 8 / 13; margin-top: 4rem; }
+.hung-gogogo { grid-column: 1 / 5; margin-top: 3rem; } .hung-beenhere { grid-column: 5 / 9; } .hung-earthonline { grid-column: 9 / 13; margin-top: 5rem; }
+.hung-wordtoflush { grid-column: 1 / 4; } .hung-up2down { grid-column: 4 / 8; margin-top: 4rem; } .hung-cyberpsychosis { grid-column: 8 / 13; }
 
 /* The sea and four chambers: big patches of wallpaper meeting edge to edge. */
 .room-family { padding-inline: 0; padding-bottom: 0; }
@@ -62,19 +64,22 @@ h1, .room-title { font-family: var(--display); font-weight: 500; text-wrap: bala
 .sea { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); align-items: center; gap: 3rem; padding: 2rem var(--gutter) 4rem; }
 .sea .painting { width: 100%; }
 .sea .project-name { font-size: 2.3rem; }
-.chambers { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); }
-.chamber { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1.5rem; min-height: 40rem; padding: clamp(2.5rem, 5vw, 5rem) var(--gutter) 0; overflow: hidden; }
-.chamber .project-name { font-size: 2.5rem; }
-.chamber-text { padding-bottom: 3rem; }
-.chamber-picture { align-self: end; }
-.chamber-picture.is-hand img { display: block; width: 100%; max-width: 31rem; height: auto; margin-inline: auto; }
-.is-sayit { grid-column: span 7; background: #0b0a08 url("/textures/wall-sayit.webp") 0 0 / 500px; }
-.is-jellit { grid-column: span 5; grid-template-columns: 1fr; background: linear-gradient(rgb(250 245 234 / 74%), rgb(250 245 234 / 74%)), #faf5ea url("/textures/wall-jellit.webp") 50% 30% / 900px; }
-.is-gleanit { grid-column: span 5; grid-template-columns: 1fr; background: #252b4a url("/textures/wall-gleanit.webp") 0 0 / 440px; }
-.is-gleanit .chamber-picture { align-self: center; margin-bottom: 4rem; }
-.is-hailit { grid-column: span 7; background: #dfe3d3 url("/textures/wall-hailit.webp") 0 0 / 440px; }
-.is-sayit, .is-gleanit { color: var(--wall-ink); }
-.is-sayit :is(.project-text, .project-foot), .is-gleanit :is(.project-text, .project-foot) { color: var(--wall-ink-soft); }
+.product { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); align-items: center; gap: clamp(1.5rem, 4vw, 4rem); padding: clamp(2.5rem, 4vw, 4rem) var(--gutter); overflow: hidden; }
+.product:nth-child(even) { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); }
+.product:nth-child(even) .product-card { order: 2; }
+.product-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, clamp(14rem, 24vw, 23rem)); align-items: center; gap: 1.5rem; padding: clamp(1.6rem, 3.6vw, 3.6rem); border-radius: var(--r); background: var(--deep); color: var(--on); }
+.product-emblem { display: block; width: 100%; height: auto; mask-image: radial-gradient(circle at 50% 48%, #000 50%, #0000 70%); }
+.wordmark { margin: 0; font: 500 clamp(2.4rem, 3.7vw, 3.5rem)/1.1 var(--text); letter-spacing: -.02em; }
+.wordmark a { display: inline-flex; align-items: center; gap: .32em; } .wordmark bdi span { color: var(--accent); }
+.wordmark img { width: 1.25em; height: 1.25em; }
+.product-slogan { margin: 1.3rem 0 0; font: 500 clamp(1.2rem, 1.7vw, 1.6rem)/1.4 var(--text); text-wrap: balance; }
+.product-card :is(.project-text, .project-foot) { color: var(--sub); }
+.product-picture.is-hand { align-self: end; margin-bottom: calc(clamp(2.5rem, 4vw, 4rem) * -1); }
+.product-picture.is-hand img { display: block; width: 100%; max-width: 25rem; height: auto; margin-inline: auto; }
+.product.is-sayit { --deep: #1c1610; --on: #ede7dc; --sub: #b9b0a0; --accent: #e5a03d; --r: 28px; background: #0b0a08 url("/textures/wall-sayit.webp") 0 0 / 500px; }
+.product.is-jellit { --deep: #000; --on: #f3ece6; --sub: #b8aca5; --accent: #e8695e; --r: 28px; background: #faf5ea url("/textures/wall-jellit.webp") 50% 30% / cover; }
+.product.is-gleanit { --deep: #252b4a url("/textures/wall-gleanit-deep.webp") 0 0 / 420px; --on: #f3efe2; --sub: #cdcfe4; --accent: #b3b8ff; --r: 12px; background: #ebe2cc url("/textures/wall-gleanit.webp") 0 0 / 420px; }
+.product.is-hailit { --deep: #18382f url("/textures/wall-hailit-deep.webp") 0 0 / 420px; --on: #f3efe2; --sub: #c3d2c6; --accent: #8fd0ae; --r: 12px; background: #dfe3d3 url("/textures/wall-hailit.webp") 0 0 / 440px; }
 
 /* Workshop: a real cabinet, one tool to a drawer. */
 .room-tools { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: 0 4rem; }
@@ -86,16 +91,21 @@ h1, .room-title { font-family: var(--display); font-weight: 500; text-wrap: bala
 .drawer-label { flex: 1; padding: 1.1rem 1.2rem .9rem; }
 .drawer-pull { width: 1.7rem; height: 1.7rem; margin: 1.1rem auto 0; border-radius: 50%; background: radial-gradient(circle at 38% 32%, #ecc984, #b27f36 48%, #744b1a); box-shadow: 0 4px 6px rgb(30 15 5 / 50%); }
 
-/* Study: a pile of cloth-bound books. */
+/* Study: four piles of cloth-bound books, each pile one subject. */
 .room-learning { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 7fr); align-items: center; gap: 2rem 4rem; padding-top: 0; }
 .room-learning .room-painting { grid-area: 1 / 1; }
-.books { grid-column: 1 / -1; }
-.book { display: grid; grid-template-columns: 19rem minmax(0, 1fr) auto; align-items: center; gap: .4rem 2.2rem; width: var(--w, 96%); margin-inline-start: var(--x, 0); padding: 1.35rem 2.4rem; border-radius: 7px 3px 3px 7px; background: var(--c) url("/textures/cloth.webp") 0 0 / 260px; background-blend-mode: soft-light; color: #fff7e6; box-shadow: inset 1.1rem 0 0 rgb(20 10 20 / 17%), inset 0 -5px 6px rgb(20 10 20 / 20%), inset 0 3px 2px rgb(255 245 220 / 20%); }
-.book :is(.project-text, .project-foot) { margin: 0; color: #fbeed8; }
-.book:nth-child(1) { --c: #9c3b2c; --w: 88%; --x: 5%; } .book:nth-child(2) { --c: #4f568f; --w: 94%; --x: 2%; }
-.book:nth-child(3) { --c: #8d5a12; --w: 84%; --x: 9%; } .book:nth-child(4) { --c: #35665b; --w: 95%; --x: 1%; }
-.book:nth-child(5) { --c: #6f3f5c; --w: 90%; --x: 6%; } .book:nth-child(6) { --c: #56693a; --w: 97%; --x: 2%; }
-.book:nth-child(7) { --c: #343b6c; --w: 100%; --x: 0; }
+.shelves { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; gap: clamp(3rem, 5vw, 5rem) clamp(2rem, 4vw, 4rem); }
+.pile .group-title { margin: 0 0 1.1rem 1.5rem; }
+.book { width: var(--w, 96%); margin-inline-start: var(--x, 0); padding: 1.15rem 1.8rem 1.1rem 2.7rem; border-radius: 7px 3px 3px 7px; background: var(--c) url("/textures/cloth.webp") 0 0 / 260px; background-blend-mode: soft-light; color: #fff7e6; box-shadow: inset 1.1rem 0 0 rgb(20 10 20 / 17%), inset 0 -5px 6px rgb(20 10 20 / 20%), inset 0 3px 2px rgb(255 245 220 / 20%); }
+[dir="rtl"] .book { padding-inline: 1.8rem; }
+.book .project-text { margin-top: .2rem; } .book .project-foot { margin-top: .35rem; } .book :is(.project-text, .project-foot) { color: #fbeed8; }
+.book:nth-of-type(6n + 1) { --w: 90%; --x: 5%; } .book:nth-of-type(6n + 2) { --w: 95%; --x: 1%; }
+.book:nth-of-type(6n + 3) { --w: 87%; --x: 8%; } .book:nth-of-type(6n + 4) { --w: 96%; --x: 3%; }
+.book:nth-of-type(6n + 5) { --w: 92%; --x: 2%; } .book:nth-of-type(6n) { --w: 98%; --x: 1%; }
+.pile:nth-child(1) .book { --c: #9c3b2c; } .pile:nth-child(1) .book:nth-of-type(even) { --c: #7d3a35; } .pile:nth-child(1) .book:nth-of-type(3n) { --c: #8d5a12; }
+.pile:nth-child(2) .book { --c: #4f568f; } .pile:nth-child(2) .book:nth-of-type(even) { --c: #343b6c; } .pile:nth-child(2) .book:nth-of-type(3n) { --c: #6f3f5c; }
+.pile:nth-child(3) .book { --c: #35665b; } .pile:nth-child(3) .book:nth-of-type(even) { --c: #28514f; }
+.pile:nth-child(4) .book { --c: #56693a; } .pile:nth-child(4) .book:nth-of-type(even) { --c: #75502f; }
 
 /* Shed: a written sheet laid over straw wallpaper. */
 .room-hardware { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: center; gap: 3rem 4rem; background: #eadcb8 url("/textures/wall-straw.webp") 50% 0 / 460px; }
@@ -134,11 +144,10 @@ body.is-searching :is(.painting, .room-note) { display: none; }
   .hero, .room-experience, .room-tools, .room-learning, .room-contributions { column-gap: 2rem; }
   .doors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .category-link { min-height: 8rem; }
-  .chamber, .is-sayit, .is-hailit { grid-column: span 6; grid-template-columns: 1fr; }
-  .chamber-picture { width: 100%; max-width: 24rem; margin-inline: auto; }
-  .is-gleanit .chamber-picture { max-width: none; }
+  .product, .product:nth-child(even) { grid-template-columns: minmax(0, 1fr); }
+  .product:nth-child(even) .product-card { order: 0; }
+  .product-picture.is-hand { width: min(100%, 22rem); margin-inline: auto; } .product-picture.frame { width: min(100%, 38rem); margin-inline: auto; }
   .drawer, .drawer:nth-child(n) { grid-column: span 3; } .drawer:nth-child(1) { grid-column: span 6; }
-  .book { grid-template-columns: 13rem minmax(0, 1fr); } .book .project-foot { grid-column: 2; }
 }
 @media (max-width: 760px) {
   body { font-size: 16px; }
@@ -154,12 +163,12 @@ body.is-searching :is(.painting, .room-note) { display: none; }
   .doors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .category-link { min-height: 7rem; font-size: 1.15rem; }
   .room-experience .room-painting { margin-block-end: -2rem; }
-  .gallery, .chambers, .cabinet { grid-template-columns: minmax(0, 1fr); }
-  .gallery > *, .chambers > .chamber, .cabinet > .drawer:nth-child(n) { grid-column: 1; grid-row: auto; margin-top: 0; }
-  .hung-jobs, .hung-beenhere, .hung-up2down { width: 88%; margin-inline-start: auto; } .hung-gogogo, .hung-wordtoflush { width: 80%; }
+  .gallery, .shelves, .product-card, .cabinet { grid-template-columns: minmax(0, 1fr); }
+  .gallery > *, .cabinet > .drawer:nth-child(n) { grid-column: 1; grid-row: auto; margin-top: 0; }
+  .hung-jobs, .hung-beenhere, .hung-cyberpsychosis { width: 88%; margin-inline-start: auto; } .hung-gogogo, .hung-wordtoflush { width: 80%; }
   .cabinet { gap: 9px; padding: 11px; margin-inline: calc(var(--gutter) * -.5); } .drawer { padding: .9rem; }
-  .chamber { min-height: 0; } .chamber-picture.is-hand { max-width: 20rem; }
-  .book, .book:nth-child(n) { grid-template-columns: 1fr; width: 100%; margin-inline-start: 0; padding-inline: 2.2rem 1.3rem; } .book .project-foot { grid-column: 1; }
+  .product-emblem { order: -1; width: min(78%, 17rem); margin: -1rem auto; }
+  .book:nth-of-type(n) { width: 100%; margin-inline-start: 0; padding-inline: 2.2rem 1.3rem; }
   .sheet { padding: .6rem 1.4rem; }
   .night .portrait { width: 11rem; margin-top: 3rem; }
   .night-painting { grid-area: auto; }
