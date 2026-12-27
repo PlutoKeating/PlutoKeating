@@ -1,0 +1,35 @@
+/* The Kept House — controls and project text. */
+.button { display: inline-flex; align-items: center; min-height: 3rem; padding: .7rem 1.5rem; border: 0; border-radius: 5px; background: var(--brick) url("/textures/cloth.webp") 0 0 / 260px; background-blend-mode: soft-light; color: #fff6e6; font: 500 1rem/1.3 var(--text); text-decoration: none; cursor: pointer; transition: background-color .16s; }
+.button:hover { background-color: #7f2419; }
+.button.is-lamp { background-color: var(--lamp); color: #2b2140; }
+.button.is-lamp:hover { background-color: #ffdc99; }
+.text-link { color: inherit; font-weight: 500; text-decoration: underline; text-decoration-thickness: .16em; text-decoration-color: color-mix(in srgb, var(--ochre) 60%, transparent); text-underline-offset: .32em; }
+.text-link:hover { text-decoration-color: var(--ochre); }
+
+.project-name { margin: 0; font: 500 1.45rem/1.3 var(--display); }
+.project-title { color: inherit; text-decoration: none; }
+.project-title::after { content: ""; position: absolute; inset: 0; }
+.project-card { position: relative; min-width: 0; }
+.project-card:hover .project-title { text-decoration: underline; text-decoration-color: var(--ochre); text-decoration-thickness: .1em; text-underline-offset: .22em; }
+.project-text { margin: .45rem 0 0; font-size: .95rem; line-height: 1.7; color: var(--ink-soft); }
+.project-foot { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; margin: .7rem 0 0; font-size: .82rem; line-height: 1.6; color: var(--ink-soft); }
+.project-source { position: relative; z-index: 1; padding-block: .3rem; color: inherit; text-decoration: underline; text-underline-offset: .25em; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
+.project-source:hover { text-decoration-color: currentColor; }
+.project-status { white-space: nowrap; }
+.project-status.is-dev { padding: .05rem .55rem; border-radius: 3px; background: #edcf92; color: #573407; }
+
+.lang-menu { position: relative; }
+.lang-menu summary { display: flex; align-items: center; gap: .45rem; min-height: 2.75rem; padding: 0 .9rem; border-radius: 5px; list-style: none; cursor: pointer; }
+.lang-menu summary::-webkit-details-marker { display: none; }
+.lang-menu summary svg { width: .8rem; }
+.lang-menu summary:hover, .lang-menu[open] summary { background: #e9dfc8; }
+.lang-popover { position: absolute; z-index: 20; inset-block-start: calc(100% + .4rem); inset-inline-end: 0; display: grid; min-width: 11rem; padding: .5rem; border-radius: 5px; background: var(--label) url("/textures/paper.webp") 0 0 / 300px; box-shadow: 0 2px 4px rgb(50 32 18 / 20%), 0 18px 30px -12px rgb(50 32 18 / 45%); }
+.lang-item { padding: .6rem .8rem; border-radius: 3px; color: var(--ink); text-decoration: none; }
+.lang-item:hover, .lang-item.is-current { background: #ece1c7; }
+
+.search { display: flex; align-items: center; gap: .7rem; min-height: 3rem; padding: 0 1.1rem; border-radius: 5px; background: #ebe1ca url("/textures/cloth.webp") 0 0 / 260px; background-blend-mode: soft-light; }
+.search svg { flex: none; width: 1.1rem; }
+.search input { width: 100%; min-width: 0; border: 0; outline: 0; background: none; color: var(--ink); font: 400 1rem/1.4 var(--text); }
+.search input::placeholder { color: #6a6070; opacity: 1; }
+.search:focus-within, :focus-visible { outline: 3px solid var(--periwinkle); outline-offset: 3px; }
+.search input:focus-visible { outline: 0; }

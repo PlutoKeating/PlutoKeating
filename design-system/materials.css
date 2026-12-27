@@ -1,0 +1,28 @@
+/* The Kept House — materials. No large area is a flat fill: every ground carries grain,
+   a printed pattern, wood or cloth. Objects are separated by material, never by a line. */
+.on-paper, body { background: var(--paper) url("/textures/paper.webp") 0 0 / 300px; }
+.wall-sea { background: #dfe5d6 url("/textures/wall-sea.webp") 50% 0 / 460px; }
+.wall-straw { background: #eadcb8 url("/textures/wall-straw.webp") 50% 0 / 460px; }
+.wall-night { background: var(--night) url("/textures/wall-night.webp") 50% 0 / 460px; }
+
+/* Paintings carry white where the paper is bare; multiplied, it becomes this page. */
+.painting { display: block; height: auto; mix-blend-mode: multiply; }
+
+.wood { background-image: url("/textures/wood.webp"); background-size: 700px; background-blend-mode: soft-light; }
+.cloth { background-image: url("/textures/cloth.webp"); background-size: 260px; background-blend-mode: soft-light; }
+
+/* A wooden frame with a paper mat, hung on the wall. */
+.frame {
+  padding: clamp(9px, 1.1vw, 15px); border-radius: 3px;
+  background: var(--oak) url("/textures/wood.webp") 0 0 / 700px; background-blend-mode: soft-light;
+  box-shadow: inset 0 2px 1px rgb(255 240 210 / 34%), inset 0 -2px 2px rgb(40 20 8 / 30%), 0 2px 3px rgb(50 32 18 / 30%), 0 14px 22px -10px rgb(50 32 18 / 48%);
+}
+.frame.is-walnut { background-color: var(--walnut); }
+.frame.is-blue { background-color: #5d6699; }
+.frame.is-brick { background-color: #9a4031; }
+.frame.is-green { background-color: #47776a; }
+.mat { padding: clamp(7px, .9vw, 13px); background: var(--label) url("/textures/paper.webp") 0 0 / 300px; box-shadow: inset 0 2px 5px rgb(50 32 18 / 34%); }
+.mat img { display: block; width: 100%; height: auto; }
+
+/* Paper laid on another surface: labels, notes, sheets. */
+.placard, .drawer-label, .sheet { background: var(--label) url("/textures/paper.webp") 0 0 / 300px; box-shadow: 0 1px 2px rgb(50 32 18 / 26%), 0 8px 14px -9px rgb(50 32 18 / 38%); }

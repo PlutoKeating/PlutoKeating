@@ -1,0 +1,18 @@
+/* The Kept House — colour, type and measure. Hues come from the four bands of the logo,
+   ground down to matte pigment. */
+@font-face { font-family: "House Kai"; font-style: normal; font-weight: 500; font-display: swap; src: url("/fonts/house-kai.woff2") format("woff2"); }
+@font-face { font-family: "Sora"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/sora-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Sora"; font-style: normal; font-weight: 500; font-display: swap; src: url("/fonts/sora-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Sora"; font-style: normal; font-weight: 600; font-display: swap; src: url("/fonts/sora-latin-600-normal.woff2") format("woff2"); }
+:root {
+  --paper: #f6f0e2; --label: #fbf6ea;
+  --ink: #2b2540; --ink-soft: #5b5262;
+  --ochre: #c67a17; --brick: #9c2f22; --periwinkle: #5a5fae; --sea: #2f6b5f;
+  --oak: #a9743f; --walnut: #5f3d27; --night: #1d2344; --lamp: #f3c877;
+  --wall-ink: #f8f1e0; --wall-ink-soft: #cfcbd6;
+  --display: "House Kai", "LXGW WenKai", "Kaiti SC", "STKaiti", "KaiTi", "Noto Naskh Arabic", "Geeza Pro", serif;
+  --text: "Sora", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Noto Sans Arabic", "Segoe UI", system-ui, sans-serif;
+  --gutter: clamp(1.25rem, 5vw, 5rem);
+  --room: clamp(5rem, 11vw, 10rem);
+  --measure: 34rem;
+}
