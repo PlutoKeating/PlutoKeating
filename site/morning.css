@@ -1,7 +1,0 @@
-/* Profile-specific daylight treatments. */
-html[data-theme="morning"] {
-  & .lang-menu .qz-menu-popover { box-shadow: 0 16px 40px rgb(85 67 80 / 18%); }
-  & .qz-menu-trigger:hover, & .qz-menu[open] .qz-menu-trigger, & .qz-menu-item:hover, & .qz-menu-item.is-current { color: var(--qz-ink); border-color: var(--qz-line-hover); }
-  & .qz-menu-item:hover, & .qz-menu-item.is-current { background: #60404a17; }
-  & .qz-btn-outline { color: var(--qz-ink); border-color: var(--qz-line-control); }
-}

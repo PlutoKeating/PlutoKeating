@@ -1,4 +1,4 @@
-import { readFile, writeFile, mkdir, copyFile, readdir, rm } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, cp, rm } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -22,6 +22,8 @@ const sections = [
   { id: 'hardware', marker: '## 🔧' },
   { id: 'contributions', marker: '## 🤝' },
 ];
+// Pixel sizes of everything in site/art, written by the script that prepares the images.
+const sizes = JSON.parse(await readFile(path.join(root, 'site', 'art', 'sizes.json'), 'utf8'));
 const inDevelopment = new Set(['earthOnline']);
 
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
@@ -72,50 +74,89 @@ for (const locale of locales) {
   if (missing.length || stale.length) throw new Error(`site/i18n/${locale.code}.json: missing [${missing.join(', ')}] stale [${stale.join(', ')}]`);
 }
 
-const arrow = '<svg class="qz-dir-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8H12.5M9 4.5L12.5 8L9 11.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const themes = [
-  { id: 'dark', file: '', color: '#000000' },
-  { id: 'morning', file: 'morning.html', color: '#fffcf7' },
-];
-const pagePath = (locale, theme) => `${locale === reference ? '/' : `/${locale.code}/`}${theme.file}`;
+const pagePath = (locale) => (locale === reference ? '/' : `/${locale.code}/`);
+// Product screens exist in Chinese and English; every other page shows the English one.
+const shotLanguage = (locale) => (locale.code === 'zh' ? 'zh' : 'en');
 
-function projectCard(project, locale) {
+// Each project is one <article class="project-card">; the rooms differ in how they show it.
+function parts(project, locale) {
   const { ui, code } = locale;
   const name = code === 'zh' ? project.name : project.key;
   const description = project.copy[code] ?? locale.projects[project.key];
   const status = inDevelopment.has(project.key)
-    ? `<span class="qz-state is-amber project-status"><i aria-hidden="true"></i>${escapeHtml(ui.dev)}</span>`
-    : project.stars === null ? ''
-      : `<span class="qz-meta project-status"><span aria-hidden="true">★</span> <span class="visually-hidden">${escapeHtml(ui.stars)}</span>${project.stars}</span>`;
-  const search = `${project.name} ${description} ${project.tech}`.toLowerCase();
-  return `<article class="qz-card is-link project-card" data-search="${escapeHtml(search)}">
-    <div class="project-meta"><span class="qz-meta" dir="ltr">${project.tech.split(' / ').map(escapeHtml).join(' · ')}</span>${status}</div>
-    <h4><a class="project-title" href="${safeUrl(project.url)}" target="_blank" rel="noopener noreferrer"><bdi>${escapeHtml(name)}</bdi></a></h4>
-    <p class="card-description">${escapeHtml(description)}</p>
-    <div class="project-bottom"><span class="project-open" aria-hidden="true">${escapeHtml(['experience', 'family'].includes(project.section) ? ui.open : ui.view)}${arrow}</span>${project.sourceUrl
-      ? `<a class="project-source" href="${safeUrl(project.sourceUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(ui.sourceAria.replace('{name}', project.key))}">${escapeHtml(ui.source)}</a>`
-      : `<span>${escapeHtml(ui.closed)}</span>`}</div>
-  </article>`;
+    ? `<span class="project-status is-dev">${escapeHtml(ui.dev)}</span>`
+    : project.stars ? `<span class="project-status"><span aria-hidden="true">★</span> <span class="visually-hidden">${escapeHtml(ui.stars)}</span>${project.stars}</span>` : '';
+  return {
+    open: (className, style = '') => `<article class="project-card ${className}"${style && ` style="${style}"`} data-search="${escapeHtml(`${project.name} ${description} ${project.tech}`.toLowerCase())}">`,
+    title: `<h3 class="project-name"><a class="project-title" href="${safeUrl(project.url)}" target="_blank" rel="noopener noreferrer"><bdi>${escapeHtml(name)}</bdi></a></h3>`,
+    text: `<p class="project-text">${escapeHtml(description)}</p>`,
+    foot: `<p class="project-foot"><span class="project-tech" dir="ltr">${project.tech.split(' / ').map(escapeHtml).join(' · ')}</span>${status}${project.sourceUrl && project.sourceUrl !== project.url
+      ? `<a class="project-source" href="${safeUrl(project.sourceUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(ui.sourceAria.replace('{name}', project.key))}">${escapeHtml(ui.source)}</a>` : ''}</p>`,
+    alt: escapeHtml(ui.shotAlt.replace('{name}', project.key)),
+  };
 }
+
+const body = ({ title, text, foot }) => title + text + foot;
+const image = (file, alt = '', className = '') => {
+  const [width, height] = sizes[file];
+  return `<img${className && ` class="${className}"`} src="/art/${file}.webp" alt="${alt}" width="${width}" height="${height}" loading="lazy" decoding="async">`;
+};
+
+// Screens hung on the parlour wall: crop ratio and frame colour differ per product.
+const frames = {
+  UltraCode: 'oak', Jobs: 'blue', GoGoGo: 'brick', BeenHere: 'walnut',
+  earthOnline: 'oak', WordToFlush: 'green', Up2Down: 'blue', Cyberpsychosis: 'walnut',
+};
+
+const rooms = {
+  experience: (projects, locale) => `<div class="wall wall-sea"><div class="gallery">${projects.map((project) => {
+    const part = parts(project, locale);
+    return `${part.open(`hung hung-${project.key.toLowerCase()}`)}<div class="frame is-${frames[project.key]}"><div class="mat">${image(`ui-${project.key.toLowerCase()}-${shotLanguage(locale)}`, part.alt)}</div></div><div class="placard">${body(part)}</div></article>`;
+  }).join('\n')}</div></div>`,
+
+  family: ([wave, ...products], locale) => {
+    const sea = parts(wave, locale);
+    return `${sea.open('sea')}${image('sea', '', 'painting')}<div class="sea-text">${body(sea)}</div></article>
+<div class="chambers">${products.map((project) => {
+  const part = parts(project, locale); const id = project.key.toLowerCase();
+  const picture = image(`${id}-${shotLanguage(locale)}`, part.alt);
+  return `${part.open(`chamber is-${id}`)}<div class="chamber-text">${body(part)}</div>${id === 'gleanit' ? `<div class="chamber-picture frame is-oak"><div class="mat">${picture}</div></div>` : `<div class="chamber-picture is-hand">${picture}</div>`}</article>`;
+}).join('\n')}</div>`;
+  },
+
+  tools: (projects, locale) => `<div class="cabinet">${projects.map((project) => {
+    const part = parts(project, locale);
+    return `${part.open('drawer')}<div class="drawer-label">${body(part)}</div><span class="drawer-pull" aria-hidden="true"></span></article>`;
+  }).join('\n')}</div>`,
+
+  learning: (projects, locale) => `<div class="books">${projects.map((project) => {
+    const part = parts(project, locale);
+    return `${part.open('book')}${part.title}${part.text}${part.foot}</article>`;
+  }).join('\n')}</div>`,
+
+  hardware: (projects, locale) => `<div class="sheet">${projects.map((project) => { const part = parts(project, locale); return `${part.open('entry')}${body(part)}</article>`; }).join('\n')}</div>`,
+  contributions: (projects, locale) => `<div class="entries">${projects.map((project) => { const part = parts(project, locale); return `${part.open('entry')}${body(part)}</article>`; }).join('\n')}</div>`,
+};
+const paintings = { experience: 'parlour', tools: 'workshop', learning: 'study', hardware: 'shed', contributions: 'fence' };
 
 function projectSections(locale) {
   return sections.map(({ id, projects }) => {
     const [title, , note] = locale.sections[id];
-    return `<section class="project-section" id="${id}" aria-labelledby="heading-${id}">
-  <div class="section-heading"><h3 id="heading-${id}">${escapeHtml(title)}<span class="qz-meta section-count">${projects.length}</span></h3><p>${escapeHtml(note)}</p></div>
-  <div class="qz-cards">${projects.map((project) => projectCard(project, locale)).join('\n')}</div>
+    const picture = paintings[id] && image(paintings[id], '', 'painting room-painting');
+    const painting = id === 'hardware' ? `<div class="frame is-walnut room-picture"><div class="mat">${picture}</div></div>` : picture ?? '';
+    return `<section class="room room-${id} project-section" id="${id}" aria-labelledby="heading-${id}">
+  <div class="room-head"><h2 class="room-title" id="heading-${id}">${escapeHtml(title)}</h2><p class="room-note">${escapeHtml(note)}</p></div>
+  ${painting}
+  ${rooms[id](projects, locale)}
 </section>`;
   }).join('\n');
 }
 
 // The view counter's server mis-sizes non-Latin labels, so its caption is page text.
-function statImages({ ui, streakLocale }, theme) {
-  const dark = theme.id === 'dark';
-  const colors = dark ? { label: '141414', value: '262626' } : { label: '574951', value: '382d32' };
+function statImages({ ui, streakLocale }) {
+  const colors = { label: '5a4a3c', value: '8a3a2c' };
   const badge = (kind, label) => `https://img.shields.io/github/${kind}/PlutoKeating?style=flat-square&label=${encodeURIComponent(label)}&labelColor=${colors.label}&color=${colors.value}`;
-  const streak = dark
-    ? 'theme=dark&background=00000000&stroke=242424&ring=BAE6FD&fire=E5A03D&currStreakLabel=BAE6FD&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=B5B5B5&dates=8A8A8A'
-    : 'background=00000000&stroke=D8CCC4&ring=226378&fire=97420C&currStreakLabel=226378&currStreakNum=282039&sideNums=282039&sideLabels=574951&dates=615362';
+  const streak = 'background=00000000&stroke=00000000&ring=3F8577&fire=C67A17&currStreakLabel=2F6B5F&currStreakNum=2B2540&sideNums=2B2540&sideLabels=5B5262&dates=6B6170';
   return [
     [`https://komarev.com/ghpvc/?username=PlutoKeating&style=flat-square&color=${colors.value}&label=GitHub`, ui.views, ui.views],
     [badge('followers', ui.followers), ui.followers],
@@ -126,36 +167,34 @@ function statImages({ ui, streakLocale }, theme) {
 
 // Runs before first paint. A saved choice wins; otherwise the browser's language
 // list decides. Only the root address redirects, so a shared /fr/ link stays French.
-function localeScript(locale, theme) {
+function localeScript(locale) {
   if (locale !== reference) return '';
-  const paths = Object.fromEntries(locales.map((item) => [item.code, pagePath(item, theme)]));
+  const paths = Object.fromEntries(locales.map((item) => [item.code, pagePath(item)]));
   return `<script>(function(){var p=${JSON.stringify(paths)},c;try{c=localStorage.getItem("pk-lang")}catch(e){}
 if(!p[c]){c="en";var l=navigator.languages||[navigator.language];for(var i=0;i<l.length;i++){var k=String(l[i]).toLowerCase().split("-")[0];if(p[k]){c=k;break}}}
 if(c!=="${reference.code}")location.replace(p[c]+location.search+location.hash)})()</script>`;
 }
 
-function render(locale, theme) {
+function render(locale) {
   const { ui } = locale;
-  const otherTheme = themes.find((item) => item !== theme);
   const raw = {
-    localeScript: localeScript(locale, theme),
+    localeScript: localeScript(locale),
     alternates: [
-      ...locales.map((item) => `<link rel="alternate" hreflang="${item.htmlLang}" href="${origin}${pagePath(item, theme)}">`),
-      `<link rel="alternate" hreflang="x-default" href="${origin}${pagePath(reference, theme)}">`,
+      ...locales.map((item) => `<link rel="alternate" hreflang="${item.htmlLang}" href="${origin}${pagePath(item)}">`),
+      `<link rel="alternate" hreflang="x-default" href="${origin}${pagePath(reference)}">`,
     ].join('\n  '),
-    languageOptions: locales.map((item) => `<a class="qz-menu-item${item === locale ? ' is-current' : ''}" href="${pagePath(item, theme)}" hreflang="${item.htmlLang}" lang="${item.htmlLang}" data-lang="${item.code}"${item === locale ? ' aria-current="page"' : ''}>${escapeHtml(item.label)}</a>`).join(''),
+    languageOptions: locales.map((item) => `<a class="lang-item${item === locale ? ' is-current' : ''}" href="${pagePath(item)}" hreflang="${item.htmlLang}" lang="${item.htmlLang}" data-lang="${item.code}"${item === locale ? ' aria-current="page"' : ''}>${escapeHtml(item.label)}</a>`).join(''),
     heroIm: escapeHtml(ui.heroIm).replace('{name}', '<bdi>PlutoKeating</bdi>'),
-    categoryLinks: sections.map(({ id }) => `<a class="qz-segment category-link" href="#${id}">${escapeHtml(locale.sections[id][1])}</a>`).join(''),
+    categoryLinks: sections.map(({ id, projects }) => `<a class="category-link is-${id}" href="#${id}"><span>${escapeHtml(locale.sections[id][1])}</span><span class="category-count">${projects.length}</span></a>`).join(''),
     projectSections: projectSections(locale),
-    statImages: statImages(locale, theme),
-    arrow,
+    statImages: statImages(locale),
+    heroPainting: image('house', escapeHtml(ui.heroAlt), 'painting hero-painting').replace('loading="lazy"', 'fetchpriority="high"'),
+    nightPainting: image('night', '', 'night-painting'),
   };
   const text = {
     ...ui, htmlLang: locale.htmlLang, dir: locale.dir, short: locale.short, ogLocale: locale.ogLocale,
-    theme: theme.id, themeColor: theme.color, canonical: `${origin}${pagePath(locale, theme)}`,
-    projectCount: allProjects.length, areaCount: sections.length,
-    initialCount: ui.count.replace('{n}', allProjects.length), chartFile: `contribution-${theme.id}-${locale.code}.svg`,
-    otherThemePath: pagePath(locale, otherTheme), otherThemeLabel: theme.id === 'dark' ? ui.light : ui.dark,
+    canonical: `${origin}${pagePath(locale)}`,
+    initialCount: ui.count.replace('{n}', allProjects.length), chartFile: `contribution-${locale.code}.svg`,
   };
   const fill = (values, transform) => (_match, key) => {
     if (!(key in values)) throw new Error(`Unknown template key: ${key}`);
@@ -166,40 +205,33 @@ function render(locale, theme) {
     .replace(/\{\{\{([a-zA-Z0-9]+)\}\}\}/g, fill(raw, String));
 }
 
-// Recolour GitHub's green ramp into the brand's monochrome ramp; the busiest days
-// catch the ice light. Cells are rounded and the labels follow the page language.
+// Recolour GitHub's green ramp into garden pigments, straw to deep green. Cells are
+// rounded and the labels follow the page language.
 const contributionSvg = await readFile(path.join(root, 'contribution-dark.svg'), 'utf8');
-const ramps = {
-  dark: ['#1c1c1c', '#3a3a3a', '#6b6b6b', '#d4d4d4', '#bae6fd', '#8a8a8a'],
-  morning: ['#ece4da', '#cbbcb4', '#9c8890', '#5b4a60', '#226378', '#615362'],
-};
+const ramp = ['#e6dcc6', '#c9cba0', '#93ab7c', '#578467', '#24564b', '#6b6170'];
 const githubRamp = ['#161b22', '#0e4429', '#006d32', '#26a641', '#39d353', '#7d8590'];
 const { months, days } = JSON.parse(await readFile(path.join(root, 'site', 'i18n', 'en.json'), 'utf8'));
-function contributionChart(locale, theme) {
+function contributionChart(locale) {
   const labels = new Map([...months.map((label, i) => [label, locale.months[i]]), ...days.map((label, i) => [label, locale.days[i]])]);
   return contributionSvg
-    .replace(/#[0-9a-f]{6}/gi, (color) => ramps[theme.id][githubRamp.indexOf(color.toLowerCase())] ?? color)
+    .replace(/#[0-9a-f]{6}/gi, (color) => ramp[githubRamp.indexOf(color.toLowerCase())] ?? color)
     .replaceAll('shape-rendering:crispedges;', '')
     .replace(/<rect /g, '<rect rx="2.5" ')
     .replace(/(<text[^>]*>)([^<]+)/g, (_match, tag, label) => tag + escapeHtml(labels.get(label.trim()) ?? label));
 }
 
-const system = path.join(root, 'Quetzalcoatl design system');
+const system = path.join(root, 'design-system');
 await rm(output, { recursive: true, force: true });
-await mkdir(path.join(output, 'fonts'), { recursive: true });
 for (const locale of locales) {
-  for (const theme of themes) {
-    const file = path.join(output, pagePath(locale, theme), theme.file ? '' : 'index.html');
-    await mkdir(path.dirname(file), { recursive: true });
-    await writeFile(file, render(locale, theme));
-    await writeFile(path.join(output, `contribution-${theme.id}-${locale.code}.svg`), contributionChart(locale, theme));
-  }
+  const file = path.join(output, pagePath(locale), 'index.html');
+  await mkdir(path.dirname(file), { recursive: true });
+  await writeFile(file, render(locale));
+  await writeFile(path.join(output, `contribution-${locale.code}.svg`), contributionChart(locale));
 }
-for (const file of ['app.js', 'favicon.ico', 'pluto-portrait.jpg', '_headers']) {
-  await copyFile(path.join(root, 'site', file), path.join(output, file));
+for (const file of ['app.js', 'favicon.ico', '_headers', '_redirects']) {
+  await cp(path.join(root, 'site', file), path.join(output, file));
 }
-await copyFile(path.join(system, 'scripts', 'optics.js'), path.join(output, 'optics.js'));
-for (const file of (await readdir(path.join(system, 'fonts'))).filter((name) => /\.(woff2?|txt)$/i.test(name))) {
-  await copyFile(path.join(system, 'fonts', file), path.join(output, 'fonts', file));
-}
+await cp(path.join(root, 'site', 'art'), path.join(output, 'art'), { recursive: true });
+await cp(path.join(system, 'fonts'), path.join(output, 'fonts'), { recursive: true });
+await cp(path.join(system, 'textures'), path.join(output, 'textures'), { recursive: true });
 console.log(`Built ${allProjects.length} projects in ${locales.length} languages into dist/`);

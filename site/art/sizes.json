@@ -1,0 +1,134 @@
+{
+ "fence": [
+  1112,
+  831
+ ],
+ "gleanit-en": [
+  1020,
+  734
+ ],
+ "gleanit-zh": [
+  1200,
+  814
+ ],
+ "hailit-en": [
+  928,
+  1136
+ ],
+ "hailit-zh": [
+  928,
+  1136
+ ],
+ "house": [
+  1046,
+  808
+ ],
+ "jellit-en": [
+  936,
+  1105
+ ],
+ "jellit-zh": [
+  936,
+  1105
+ ],
+ "logo": [
+  1000,
+  173
+ ],
+ "night": [
+  954,
+  721
+ ],
+ "parlour": [
+  974,
+  823
+ ],
+ "sayit-en": [
+  907,
+  1201
+ ],
+ "sayit-zh": [
+  907,
+  1201
+ ],
+ "sea": [
+  1146,
+  697
+ ],
+ "shed": [
+  1056,
+  832
+ ],
+ "study": [
+  829,
+  832
+ ],
+ "ui-beenhere-en": [
+  1250,
+  850
+ ],
+ "ui-beenhere-zh": [
+  1250,
+  850
+ ],
+ "ui-cyberpsychosis-en": [
+  1280,
+  745
+ ],
+ "ui-cyberpsychosis-zh": [
+  1280,
+  745
+ ],
+ "ui-earthonline-en": [
+  1280,
+  559
+ ],
+ "ui-earthonline-zh": [
+  1280,
+  559
+ ],
+ "ui-gogogo-en": [
+  1125,
+  950
+ ],
+ "ui-gogogo-zh": [
+  1125,
+  950
+ ],
+ "ui-jobs-en": [
+  1250,
+  800
+ ],
+ "ui-jobs-zh": [
+  1250,
+  800
+ ],
+ "ui-ultracode-en": [
+  1280,
+  815
+ ],
+ "ui-ultracode-zh": [
+  1280,
+  815
+ ],
+ "ui-up2down-en": [
+  1125,
+  900
+ ],
+ "ui-up2down-zh": [
+  1125,
+  900
+ ],
+ "ui-wordtoflush-en": [
+  700,
+  875
+ ],
+ "ui-wordtoflush-zh": [
+  700,
+  875
+ ],
+ "workshop": [
+  890,
+  819
+ ]
+}

@@ -1,6 +1,6 @@
 # 部署到 Cloudflare Pages
 
-这个仓库是使用 Tailwind CSS 构建的静态站点。`README.md` 是项目资料来源；构建脚本从项目表格生成页面，将贡献图转换为网站配色，从 `Quetzalcoatl design system/` 复制字体与光学脚本，并把可部署文件写入 `dist/`。
+这个仓库是使用 Tailwind CSS 构建的静态站点。`README.md` 是项目资料来源；构建脚本从项目表格生成页面，将贡献图转换为网站配色，从 `design-system/` 复制字体与材质纹理，并把可部署文件写入 `dist/`。
 
 ## 1. 连接 GitHub 仓库
 
@@ -27,13 +27,14 @@
 在 **Deployments** 中确认生产部署为 **Success**，并打开分配的 `<项目名>.pages.dev`。检查首页、项目搜索、头像、贡献墙和下面几个静态资源：
 
 - `/style.css`
-- `/morning.html`（亮色主页，页脚可返回暗色 `/`）
-- `/en/`、`/ar/`、`/fr/`、`/ru/`、`/es/`（其他语言，各自也有 `morning.html`）
+- `/morning.html`（旧地址，应跳转到 `/`）
+- `/en/`、`/ar/`、`/fr/`、`/ru/`、`/es/`（其他语言）
 - `/app.js`
-- `/optics.js`
+- `/art/house.webp`
+- `/textures/paper.webp`
 - `/fonts/sora-latin-500-normal.woff2`
-- `/pluto-portrait.jpg`
-- `/contribution-dark-zh.svg`
+- `/art/portrait.webp`（由 `site/pluto-portrait.jpg` 缩小而来）
+- `/contribution-zh.svg`
 
 仓库已经把 `_headers` 复制到部署目录，安全响应头会自动生效。无需配置 Pages Functions、绑定、兼容日期、路由或额外缓存规则。
 
@@ -67,6 +68,6 @@
 - 增删项目时同步这四个文件；缺译或多出条目，构建会报错并列出名称。
 - 访问 `/` 时，手动选过的语言优先，其次按浏览器语言匹配，都不匹配时用英语。直接打开 `/fr/` 这类地址不会跳转。
 
-项目内容请编辑 `README.md`，页面布局与站点专属样式在 `site/`；品牌 tokens、组件样式、字体和光学脚本来自 `Quetzalcoatl design system/`，构建时直接引用，改动视觉请先读该目录的 `README.md`。构建结果 `dist/` 已加入 `.gitignore`，无需提交。
+项目内容请编辑 `README.md`，页面布局与站点专属样式在 `site/`；颜色、材质、控件样式、字体和纹理来自 `design-system/`，构建时直接引用，改动视觉请先读该目录的 `README.md`。构建结果 `dist/` 已加入 `.gitignore`，无需提交。
 
 参考：[Git 集成](https://developers.cloudflare.com/pages/get-started/git-integration/) · [构建镜像](https://developers.cloudflare.com/pages/configuration/build-image/) · [自定义域名](https://developers.cloudflare.com/pages/configuration/custom-domains/) · [预览部署](https://developers.cloudflare.com/pages/configuration/preview-deployments/)
