@@ -28,11 +28,12 @@
 
 - `/style.css`
 - `/morning.html`（亮色主页，页脚可返回暗色 `/`）
+- `/en/`、`/ar/`、`/fr/`、`/ru/`、`/es/`（其他语言，各自也有 `morning.html`）
 - `/app.js`
 - `/optics.js`
 - `/fonts/sora-latin-500-normal.woff2`
 - `/pluto-portrait.jpg`
-- `/contribution-site.svg`
+- `/contribution-dark-zh.svg`
 
 仓库已经把 `_headers` 复制到部署目录，安全响应头会自动生效。无需配置 Pages Functions、绑定、兼容日期、路由或额外缓存规则。
 
@@ -59,6 +60,12 @@
 - **更新后看到旧样式**：先确认新部署为 Success；本项目使用 Pages 默认的静态资源缓存，不需要额外的 Cache Rule。
 
 本地预览需要 Node.js 20 或更新版本以及 Python 3：先运行 `npm ci`、`npm run build`，再运行 `npm run dev`，打开 <http://localhost:4173>。
+
+## 多语言
+
+- 语言文件在 `site/i18n/<代码>.json`。README 表格里的介绍按「中文<br>English」书写，其余四种语言写在各自文件的 `projects` 里，键是项目名中第一个 ` · ` 之前的部分。
+- 增删项目时同步这四个文件；缺译或多出条目，构建会报错并列出名称。
+- 访问 `/` 时，手动选过的语言优先，其次按浏览器语言匹配，都不匹配时用英语。直接打开 `/fr/` 这类地址不会跳转。
 
 项目内容请编辑 `README.md`，页面布局与站点专属样式在 `site/`；品牌 tokens、组件样式、字体和光学脚本来自 `Quetzalcoatl design system/`，构建时直接引用，改动视觉请先读该目录的 `README.md`。构建结果 `dist/` 已加入 `.gitignore`，无需提交。
 

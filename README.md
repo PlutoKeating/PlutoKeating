@@ -47,10 +47,26 @@
 | 项目 Project | 简介 About | ⭐ | 技术 Stack |
 | :--- | :--- | :---: | :--- |
 | [UltraCode](https://ultracode.plutokeating.beer) | 基于官方 OpenCode V2 的目标工程层：用一句话说清目标，UltraBuild / UltraPlan 双角色自动澄清、实现、开真实浏览器验收；终端、桌面、网页、手机共享同一进度 · [源码](https://github.com/PlutoKeating/Project.UltraCode)<br>A goal-engineering layer on official OpenCode V2: state the goal once, and UltraBuild / UltraPlan clarify, implement and verify in a real browser | <!-- stars:PlutoKeating/Project.UltraCode -->⭐ **0**<!-- /stars --> | Goal Engineering / OpenCode V2 / TUI/Desktop/Mobile |
+| [Jobs](https://jobs.plutokeating.beer) | 把产品放进一座住着 200 位 AI 居民的小镇，在真实用户到来之前，先看谁会注意到、谁会用、谁会留下 · [源码](https://github.com/PlutoKeating/Project.Jobs)<br>Launch your product into a town of 200 AI residents and see who notices it, who tries it and who stays, before real users do | <!-- stars:PlutoKeating/Project.Jobs -->⭐ **0**<!-- /stars --> | TypeScript / C# |
 | [GoGoGo · 走不走](https://gogogo.plutokeating.beer) | 根据位置、场景与偏好生成可执行的出行计划；源码暂未公开<br>An AI outing planner with a public Web experience | — | TypeScript / Vue |
 | [BeenHere · 来过](https://beenhere.plutokeating.beer) | 保存普通人的真实采访，让记录可以认领、修订与撤回 · [源码](https://github.com/PlutoKeating/Project.BeenHere)<br>A public archive of everyday conversations | <!-- stars:PlutoKeating/Project.BeenHere -->⭐ **0**<!-- /stars --> | TypeScript |
+| [earthOnline · 地球 Online](https://earthonline.cool) | 把文字、图片、录音或视频里的经历，变成一张人生成就卡和分享海报；开发中，源码暂未公开<br>Turn a moment from your life, told in text, photos, audio or video, into an achievement card and a shareable poster; in development | — | TypeScript / React / Taro |
 | [WordToFlush](https://wtf.plutokeating.beer) | AI 语义猜词网页游戏：单人练习、房号联机或随机匹配，猜得越近热度越高 · [源码](https://github.com/PlutoKeating/Project.WordToFlush)<br>A semantic word-guessing web game — solo, private rooms or random matchmaking | <!-- stars:PlutoKeating/Project.WordToFlush -->⭐ **2**<!-- /stars --> | TypeScript / Vue |
-| [Up2Down · 奔跑即故障](https://up2down.plutokeating.beer) | 多人绘画赛跑派对游戏：分部位接力画出专属小马，腿长比例直接决定奔跑速度，输入房号即可联机竞速 · [源码](https://github.com/Hfy1313113/Up2Down)<br>A multiplayer draw-your-own-steed racing game where leg proportions decide the speed | <!-- stars:Hfy1313113/Up2Down -->⭐ **1**<!-- /stars --> | TypeScript / React / Three.js |
+| [Up2Down · 抽象](https://up2down.plutokeating.beer) | 多人绘画赛跑派对游戏：分部位接力画出专属小马，腿长比例直接决定奔跑速度，输入房号即可联机竞速 · [源码](https://github.com/Hfy1313113/Up2Down)<br>A multiplayer draw-your-own-steed racing game where leg proportions decide the speed | <!-- stars:Hfy1313113/Up2Down -->⭐ **1**<!-- /stars --> | TypeScript / React / Three.js |
+| [Cyberpsychosis](https://cyberpsychosis.plutokeating.beer) | 涌现式游戏的引擎中间件：定义少量规则，让化学、物理与社会模拟自己长出故事，可在网页沙盒里直接试 · [源码](https://github.com/PlutoKeating/Project.Cyberpsychosis)<br>Engine middleware for emergent games: define a few rules and let chemistry, physics and social simulation grow the story, with a live web sandbox | <!-- stars:PlutoKeating/Project.Cyberpsychosis -->⭐ **0**<!-- /stars --> | TypeScript |
+
+## 🌊 eWave 与产品矩阵 · eWave & Product Family
+
+> 一套关于记忆与人格的研究，和四款各自独立的产品。
+> One line of research on memory and persona, and four products that stand on their own.
+
+| 项目 Project | 简介 About | ⭐ | 技术 Stack |
+| :--- | :--- | :---: | :--- |
+| [eWave](https://ewave.plutokeating.beer) | 面向任意 agent 框架的人格与记忆数据系统：一次模型调用只是一朵浪，人格与记忆才是海；源码暂未公开<br>A persona and memory data system for any agent framework: one model call is a wave, persona and memory are the sea | — | TypeScript |
+| [SayIt · 你讲](https://sayit.causally.xyz) | 想到就说、就写、就拍，SayIt 把碎碎念理成清楚的文字，同一件事自动归到一起，原话都留着；源码暂未公开<br>Say it, type it or snap it: SayIt turns rambling into clear notes, groups what belongs together and keeps your original words | — | Web / Desktop / Android / Watch |
+| [JellIt](https://jellit.causally.xyz) | 把不急、但会忘的小事说给 JellIt，它会在合适的时候叫你，并带着准备好的下一步；源码暂未公开<br>Hand JellIt the small things that are not urgent but easy to forget; it calls you at the right moment with the next step ready | — | TypeScript |
+| [GleanIt](https://gleanit.causally.xyz) | 让 Claude Code、Codex、OpenCode 和 DeepSeek Harness 共用一份记忆，换个会话、工具或设备也能接着做事 · [源码](https://github.com/PlutoKeating-Causally/Project.GleanIt)<br>One memory shared by Claude Code, Codex, OpenCode and DeepSeek Harness, so work carries on across sessions, tools and devices | <!-- stars:PlutoKeating-Causally/Project.GleanIt -->⭐ **0**<!-- /stars --> | Rust / TypeScript |
+| [HailIt](https://hailit.causally.xyz) | 出门以后，用手机上的飞书或 Lark 继续指挥你电脑上的 agent，要你点头时点一下就行 · [源码](https://github.com/PlutoKeating-Causally/Project.HailIt)<br>Direct the agents on your own computer from Feishu or Lark on your phone, and approve with one tap | <!-- stars:PlutoKeating-Causally/Project.HailIt -->⭐ **0**<!-- /stars --> | TypeScript |
 
 ## 🛠 效率和工具 · Productivity & Tools
 
@@ -59,55 +75,50 @@
 
 | 项目 Project | 简介 About | ⭐ | 技术 Stack |
 | :--- | :--- | :---: | :--- |
-| [Project.Projects](https://github.com/PlutoKeating/Project.Projects) | 跟着项目走的 AGENTS.md 规范：一句「接入规范」让 coding agent 按你的工程习惯干活，目录布局也有标准 · [源码](https://github.com/PlutoKeating/Project.Projects)<br>A portable AGENTS.md constitution that travels with each repository | <!-- stars:PlutoKeating/Project.Projects -->⭐ **0**<!-- /stars --> | Markdown |
-| [GleanIt](https://gleanit.plutokeating.beer) | 让 Claude Code、Codex 和 OpenCode 记住你的偏好和项目背景，换个会话或设备也能接着做事 · [源码](https://github.com/PlutoKeating/Project.GleanIt)<br>Carry your preferences and project context across sessions and devices in Claude Code, Codex, and OpenCode | <!-- stars:PlutoKeating/Project.GleanIt -->⭐ **4**<!-- /stars --> | Rust / TypeScript |
+| [Project.Projects](https://github.com/PlutoKeating/Project.Projects) | 给 coding agent 用的一整套提示词：全局规范、角色、技能与模板，可独立使用，也是 UltraCode 的提示词来源 · [源码](https://github.com/PlutoKeating/Project.Projects)<br>A full prompt pack for coding agents: global rules, roles, skills and templates, usable on its own and the prompt source for UltraCode | <!-- stars:PlutoKeating/Project.Projects -->⭐ **0**<!-- /stars --> | Markdown / Shell |
 | [dsh-lark-bot](https://dsh-lark-bot.plutokeating.beer) | 把 DeepSeek Harness 接入飞书：扫码绑定、流式卡片与并行任务 · [源码](https://github.com/PlutoKeating/dsh-lark-bot)<br>Use a coding agent directly from Feishu/Lark | <!-- stars:PlutoKeating/dsh-lark-bot -->⭐ **47**<!-- /stars --> | TypeScript |
+| [PowerPresent](https://github.com/PlutoKeating/Project.PowerPresent) | 让 agent 做出能讲清楚一件事的 PPT：每页一句结论，图示优先，导出后文字、形状和图表都能继续改 · [源码](https://github.com/PlutoKeating/Project.PowerPresent)<br>A skill that helps agents build decks that make a point: one conclusion per slide, diagrams first, fully editable PPTX | <!-- stars:PlutoKeating/Project.PowerPresent -->⭐ **1**<!-- /stars --> | Python |
+| [UltraCam](https://github.com/PlutoKeating/Project.UltraCam) | 安卓原生相机：前后摄像头同时入画，一次快门合成一张照片，并带胶片感调色；仍在完善 · [源码](https://github.com/PlutoKeating/Project.UltraCam)<br>A native Android camera that puts the front and rear cameras in one photo, with film-like styles; still being refined | <!-- stars:PlutoKeating/Project.UltraCam -->⭐ **0**<!-- /stars --> | Kotlin / Compose / CameraX |
 | [Milano Library](https://github.com/PlutoKeating/Project.MilanoLibrary) | 无数据库的视频资料库与重组编译器 · [源码](https://github.com/PlutoKeating/Project.MilanoLibrary)<br>Database-less video vault and recomposition compiler | <!-- stars:PlutoKeating/Project.MilanoLibrary -->⭐ **2**<!-- /stars --> | Python |
 | [quickToMyEnv](https://github.com/PlutoKeating/quickToMyEnv) | 在新电脑上快速重建熟悉的 Linux 环境 · [源码](https://github.com/PlutoKeating/quickToMyEnv)<br>Rebuild a familiar Linux environment | <!-- stars:PlutoKeating/quickToMyEnv -->⭐ **1**<!-- /stars --> | Shell |
 | [autoTmux](https://github.com/PlutoKeating/autoTmux) | 登录 Shell 时自动启用 tmux · [源码](https://github.com/PlutoKeating/autoTmux)<br>Automatically start tmux on shell login | <!-- stars:PlutoKeating/autoTmux -->⭐ **0**<!-- /stars --> | Shell |
 
 ## 📚 学习类 · Learning
 
-> 点击项目进入学习站。plusOne 使用独立域名；Insight 的新域名正在配置。
-> Open the learning site. plusOne uses its own domain; Insight's new domain is being configured.
+> 点击项目进入学习站。每个站点都可以直接打开。
+> Every learning site opens directly in the browser.
 
 | 项目 Project | 简介 About | ⭐ | 技术 Stack |
 | :--- | :--- | :---: | :--- |
 | [plusOne](https://plusone.plutokeating.beer) | 从零开始学习 AI 应用开发的成长路线图 · [源码](https://github.com/PlutoKeating/Project.plusOne)<br>A practical path into AI application development | <!-- stars:PlutoKeating/Project.plusOne -->⭐ **1**<!-- /stars --> | Markdown |
-| [Insight](https://insight.milanolibrary.plutokeating.beer) | 多章节文献解读、批判性评述与实践指导；新域名配置中 · [源码](https://github.com/PlutoKeating/Project.Insight)<br>A bilingual research commentary wiki | <!-- stars:PlutoKeating/Project.Insight -->⭐ **0**<!-- /stars --> | HTML |
+| [Insight](https://insight.milanolibrary.plutokeating.beer) | 多章节文献解读、批判性评述与实践指导 · [源码](https://github.com/PlutoKeating/Project.Insight)<br>A bilingual research commentary wiki | <!-- stars:PlutoKeating/Project.Insight -->⭐ **0**<!-- /stars --> | HTML |
 | [calculusii](https://calculusii.milanolibrary.plutokeating.beer) | 高等数学（二）交互式备考资料 · [源码](https://github.com/PlutoKeating/calculus_II)<br>Interactive Calculus II review | <!-- stars:PlutoKeating/calculus_II -->⭐ **0**<!-- /stars --> | TypeScript |
 | [deeplearning](https://deeplearning.milanolibrary.plutokeating.beer) | 深度学习与计算机视觉交互式备考网站 · [源码](https://github.com/PlutoKeating/deepLearning)<br>Deep learning and computer vision exam prep | <!-- stars:PlutoKeating/deepLearning -->⭐ **0**<!-- /stars --> | HTML |
 | [computernetwork](https://computernetwork.milanolibrary.plutokeating.beer) | 计算机网络知识速览与交互式测验 · [源码](https://github.com/PlutoKeating/computerNetwork)<br>Computer networking review and quizzes | <!-- stars:PlutoKeating/computerNetwork -->⭐ **0**<!-- /stars --> | Python / TypeScript |
+| [Discrete Maths · 离散数学](https://discretemath.milanolibrary.plutokeating.beer) | 从真实英文考卷出发的离散数学学习站：逻辑、关系、计数与图论，附期末冲刺 · [源码](https://github.com/PlutoKeating/discreteMaths)<br>Discrete maths built from real exam papers: logic, relations, counting and graphs, with a final sprint | <!-- stars:PlutoKeating/discreteMaths -->⭐ **0**<!-- /stars --> | JavaScript |
+| [Python Final · Python 期末冲刺](https://python.milanolibrary.plutokeating.beer) | 22 张考点卡加十题闭卷自测，两小时过一遍 Python 期末重点 · [源码](https://github.com/PlutoKeating/python-final)<br>22 topic cards and a ten-question closed-book test: the Python final in two hours | <!-- stars:PlutoKeating/python-final -->⭐ **0**<!-- /stars --> | JavaScript |
 
-## 🔧 技术开源与源码分享 · Hardware & Source
+## 🔧 硬件与系统移植 · Hardware & System Ports
 
-> 设备改造、系统移植与相关逆向实践。
-> Device adaptation, system ports and reverse-engineering notes.
+> 机械臂、设备改造与系统移植。
+> Robot arms, device conversions and system ports.
 
 | 项目 Project | 简介 About | ⭐ | 技术 Stack |
 | :--- | :--- | :---: | :--- |
+| [SO-ARM · 双臂演示](https://soarm.plutokeating.beer) | 观众伸手，机械臂就转过去看着手并跟着动：双臂演示的浏览器控制台与上手线路 · [源码](https://github.com/PlutoKeating/Project.soArm)<br>Reach out and the robot arms turn to follow your hand: a browser console and setup guide for a dual-arm demo | <!-- stars:PlutoKeating/Project.soArm -->⭐ **0**<!-- /stars --> | Python / Astro |
 | [Project.Villy](https://github.com/PlutoKeating/Project.Villy) | 将小米初代扫地机器人改造为可运行 Linux 的机器人底盘 · [源码](https://github.com/PlutoKeating/Project.Villy)<br>Linux robot chassis from a first-generation robot vacuum | <!-- stars:PlutoKeating/Project.Villy -->⭐ **3**<!-- /stars --> | C |
 | [Project.MiPad2Xubuntu](https://github.com/PlutoKeating/Project.MiPad2Xubuntu) | 小米平板 2 的 Xubuntu 24.04 移植工具与指南 · [源码](https://github.com/PlutoKeating/Project.MiPad2Xubuntu)<br>Xubuntu 24.04 port and toolkit for the Mi Pad 2 | <!-- stars:PlutoKeating/Project.MiPad2Xubuntu -->⭐ **1**<!-- /stars --> | Shell |
 | [Project.GT](https://github.com/PlutoKeating/Project.GT) | 为 Samsung GT-I9082i 移植 Debian/Linux · [源码](https://github.com/PlutoKeating/Project.GT)<br>Debian armhf port for the Samsung GT-I9082i | <!-- stars:PlutoKeating/Project.GT -->⭐ **0**<!-- /stars --> | Shell |
 
-## 💡 嵌入式开发 · Embedded Development
-
-> 微控制器与硬件交互实践。
-> Microcontrollers and hands-on hardware work.
-
-| 项目 Project | 简介 About | ⭐ | 技术 Stack |
-| :--- | :--- | :---: | :--- |
-| [Project.LightsUP](https://github.com/PlutoKeating/Project.LightsUP) | STM32F1XX 蜂鸣器与 RGB LED 演示项目 · [源码](https://github.com/PlutoKeating/Project.LightsUP)<br>STM32 sound and LED demo | <!-- stars:PlutoKeating/Project.LightsUP -->⭐ **1**<!-- /stars --> | C |
-
 ## 🤝 共创项目 · Collaborative Projects
 
-> 以下是参与开发或衍生改造的 Fork。项目归属原作者；这里展示我参与的部分。
-> Forks and upstream projects are credited explicitly.
+> 项目归属原作者；这里写明我参与的部分。
+> These projects belong to their authors; each entry says what I contributed.
 
-| 项目 Project（Fork） | 原仓库与说明 Upstream & About | ⭐ |
+| 项目 Project | 说明与贡献 About & Contribution | ⭐ |
 | :--- | :--- | :---: |
-| [mimocode-telegram-bot](https://github.com/PlutoKeating/mimocode-telegram-bot) | 原仓库 [morandot/mimocode-telegram-bot](https://github.com/morandot/mimocode-telegram-bot)：通过 Telegram 控制 MiMoCode 编程代理 · [源码](https://github.com/PlutoKeating/mimocode-telegram-bot)<br>Upstream: control a MiMoCode coding agent from Telegram | <!-- stars:PlutoKeating/mimocode-telegram-bot -->⭐ **1**<!-- /stars --> |
-| [AI_NovelGenerator_remix_PK](https://github.com/PlutoKeating/AI_NovelGenerator_remix_PK) | 基于 [YILING0013/AI_NovelGenerator](https://github.com/YILING0013/AI_NovelGenerator) 的长篇小说生成衍生版本 · [源码](https://github.com/PlutoKeating/AI_NovelGenerator_remix_PK)<br>A fork for multi-chapter novel generation | <!-- stars:PlutoKeating/AI_NovelGenerator_remix_PK -->⭐ **0**<!-- /stars --> |
+| [mimocode-telegram-bot](https://github.com/morandot/mimocode-telegram-bot) | 用 Telegram 控制 MiMoCode 编程代理；我贡献了消息详略控制、输入状态提示与目录浏览，已合并进上游 · [源码](https://github.com/morandot/mimocode-telegram-bot)<br>Control a MiMoCode coding agent from Telegram; my message verbosity control, typing indicators and folder browser are merged upstream | <!-- stars:morandot/mimocode-telegram-bot -->⭐ **4**<!-- /stars --> |
+| [dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) | DeepSeek Harness 插件的开源生态雷达；我登记并持续更新了其中的 dsh-lark-bot 条目 · [源码](https://github.com/AdamPlatin123/dsh-plugin-radar)<br>An open-source radar for DeepSeek Harness plugins; I added and maintain its dsh-lark-bot entry | <!-- stars:AdamPlatin123/dsh-plugin-radar -->⭐ **1506**<!-- /stars --> |
 
 ## 📊 统计 · Stats
 

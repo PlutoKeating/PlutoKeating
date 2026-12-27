@@ -1,3 +1,18 @@
+// Remember an explicit language choice; the root page reads it before first paint.
+const languageMenu = document.querySelector('.lang-menu');
+languageMenu.querySelectorAll('[data-lang]').forEach((link) => link.addEventListener('click', () => {
+  try { localStorage.setItem('pk-lang', link.dataset.lang); } catch { /* storage can be blocked */ }
+  link.hash = location.hash;
+}));
+document.addEventListener('click', (event) => {
+  if (!languageMenu.contains(event.target)) languageMenu.open = false;
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || !languageMenu.open) return;
+  languageMenu.open = false;
+  languageMenu.querySelector('summary').focus();
+});
+
 const search = document.querySelector('#project-search');
 const cards = [...document.querySelectorAll('.project-card')];
 const sections = [...document.querySelectorAll('.project-section')];
@@ -15,7 +30,7 @@ search?.addEventListener('input', () => {
   for (const section of sections) {
     section.hidden = !section.querySelector('.project-card:not([hidden])');
   }
-  count.textContent = `${visible} 个项目`;
+  count.textContent = document.body.dataset.count.replace('{n}', visible);
   empty.hidden = visible !== 0;
 });
 
@@ -91,7 +106,7 @@ document.querySelectorAll('.remote-stat').forEach((img) => {
   const fallback = () => {
     const link = document.createElement('a');
     link.href = 'https://github.com/PlutoKeating';
-    link.textContent = `${img.alt}：前往 GitHub 查看`;
+    link.textContent = `${img.alt} · ${document.body.dataset.statFallback}`;
     link.className = 'stat-fallback';
     img.replaceWith(link);
   };

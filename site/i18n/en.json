@@ -1,0 +1,34 @@
+{
+  "htmlLang": "en", "dir": "ltr", "label": "English", "short": "EN", "ogLocale": "en_US", "streakLocale": "en",
+  "ui": {
+    "metaTitle": "PlutoKeating — Developer Archive",
+    "metaDescription": "Selected work by PlutoKeating: products you can try now, tools, learning sites, hardware projects and collaborations.",
+    "skip": "Skip to content", "homeAria": "PlutoKeating home", "navAria": "Main navigation",
+    "navProjects": "Projects", "navActivity": "Activity", "navContact": "Contact", "langAria": "Choose language",
+    "heroHello": "Hello, world.", "heroIm": "I'm {name}.",
+    "heroLead1": "Constantly crashing where code, hardware and AI meet.", "heroLead2": "I build useful things and enjoy taking problems apart.",
+    "ctaTry": "Try the work", "ctaAll": "Browse all projects", "motto": "That is to make positive impacts on the world :)",
+    "statProjects": "projects and still exploring", "statAreas": "areas of work", "statFields": "fields: code, hardware, AI",
+    "figTag": "Code · Hardware · AI", "portraitAlt": "Portrait of PlutoKeating: a shadow cast on sunlit ground",
+    "catalogTitle": "Project archive", "catalogSub": "Live products, everyday tools, learning resources, hardware work and collaborations.", "catAria": "Project categories",
+    "searchLabel": "Search projects", "searchPlaceholder": "Name, language or keyword", "count": "Projects: {n}",
+    "emptyTitle": "No matching projects", "emptyText": "Try another name or language, or clear the search to see everything.", "clear": "Clear search",
+    "activityTitle": "Activity", "activitySub": "Small commits, steady growth.", "activityMeta": "Contributions",
+    "chartAria": "GitHub contribution heatmap, scrolls sideways", "chartAlt": "GitHub contribution heatmap of PlutoKeating",
+    "statsTitle": "Stay connected, keep building.", "statsText": "GitHub profile views, followers, stars and commit streak.", "statsLink": "View GitHub profile",
+    "views": "Profile views", "followers": "Followers", "stars": "Stars", "streak": "Commit streak", "statFallback": "view on GitHub",
+    "contactTitle": "Have an idea? Let's talk.", "contactNote": "Write to me about a project, a technology or something new.",
+    "light": "Light version", "dark": "Dark version", "source": "View source", "sourceAria": "View the source of {name}", "closed": "Source not public",
+    "open": "Open", "view": "View project", "dev": "In development"
+  },
+  "months": ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
+  "days": ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],
+  "sections": {
+    "experience": ["Live projects", "Live", "Open a product and try it"],
+    "family": ["eWave & product family", "eWave", "One line of research and four independent products"],
+    "tools": ["Productivity & tools", "Tools", "Practical tools and open-source solutions"],
+    "learning": ["Learning", "Learning", "Interactive courses and study material"],
+    "hardware": ["Hardware & system ports", "Hardware", "Robot arms, device conversions and system ports"],
+    "contributions": ["Collaborations", "Collabs", "Projects belong to their authors; my part is noted"]
+  }
+}

@@ -1,8 +1,7 @@
 /* Profile-specific daylight treatments. */
 html[data-theme="morning"] {
-  & .overview-figure { color: var(--qz-ink); }
-  & .project-card:hover .project-title svg,
-  & .card-description a:hover,
-  & .stat-fallback:hover { color: var(--qz-link-hover); }
-  & .activity-chart { background: #171519; }
+  & .lang-menu .qz-menu-popover { box-shadow: 0 16px 40px rgb(85 67 80 / 18%); }
+  & .qz-menu-trigger:hover, & .qz-menu[open] .qz-menu-trigger, & .qz-menu-item:hover, & .qz-menu-item.is-current { color: var(--qz-ink); border-color: var(--qz-line-hover); }
+  & .qz-menu-item:hover, & .qz-menu-item.is-current { background: #60404a17; }
+  & .qz-btn-outline { color: var(--qz-ink); border-color: var(--qz-line-control); }
 }

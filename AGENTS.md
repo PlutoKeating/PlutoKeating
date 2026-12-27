@@ -34,6 +34,7 @@ PlutoKeating 的 GitHub 主页仓库：根目录 `README.md` 是主页正文，`
 ## 本地硬约束
 
 - README 里的星数由 `scripts/update-stars.mjs` 回填，改 README 时保留 `<!-- stars:owner/repo -->` 与 `<!-- /stars -->` 成对标记。
+- 增删 README 项目时，同步 `site/i18n/` 下 `ar`、`fr`、`ru`、`es` 四个文件的 `projects`，缺译会让构建失败。
 
 ## 谁能授权
 
